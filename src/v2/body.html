@@ -37,6 +37,8 @@
 <!-- ===================== HERO ===================== -->
 <section class="hero">
   <div class="grid-bg"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="beams" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="glow glow-a"></div>
   <div class="glow glow-b"></div>
   <div class="container">
@@ -85,8 +87,10 @@
           </div>
         </div>
       </div>
+      <div class="hero-live">
       <div class="float-card fc-1"><span class="ic"><svg><use href="#i-wa"/></svg></span><div><b>Novo contato no WhatsApp</b><small>respondido automaticamente</small></div></div>
       <div class="float-card fc-2"><span class="ic"><svg><use href="#i-search-check"/></svg></span><div><b>Encontrado no Google</b><small>SEO trabalhando por você</small></div></div>
+      </div>
     </div>
   </div>
 </section>
@@ -150,24 +154,33 @@
         <li><svg><use href="#i-stethoscope"/></svg>Saúde e clínicas</li><li><svg><use href="#i-scissors"/></svg>Beleza e barbearias</li><li><svg><use href="#i-scale"/></svg>Jurídico</li><li><svg><use href="#i-dumbbell"/></svg>Fitness</li><li><svg><use href="#i-graduation-cap"/></svg>Infoprodutos e educação</li><li><svg><use href="#i-store"/></svg>Comércio local</li><li><svg><use href="#i-briefcase"/></svg>Serviços B2B</li>
       </ul>
     </div>
-    <div class="compare reveal">
-      <div class="cmp bad">
-        <h3><span class="b"><svg><use href="#i-x"/></svg></span>Sem a estrutura certa</h3>
-        <ul>
-          <li><svg><use href="#i-x"/></svg>Cliente procura no Google e encontra o concorrente</li>
-          <li><svg><use href="#i-x"/></svg>Mensagens sem resposta viram vendas perdidas</li>
-          <li><svg><use href="#i-x"/></svg>Anúncios rodando sem página preparada para converter</li>
-          <li><svg><use href="#i-x"/></svg>Tudo manual: follow-up, agenda e pós-venda dependem de lembrar</li>
-        </ul>
-      </div>
-      <div class="cmp good">
-        <h3><span class="b"><svg><use href="#i-check"/></svg></span>Com a deviego serviços</h3>
-        <ul>
-          <li><svg><use href="#i-check"/></svg>Presença profissional que passa confiança no primeiro clique</li>
-          <li><svg><use href="#i-check"/></svg>Tráfego e SEO levando pessoas certas até você</li>
-          <li><svg><use href="#i-check"/></svg>Atendimento automático que responde na hora, inclusive fora do horário</li>
-          <li><svg><use href="#i-check"/></svg>Fluxos com IA que acompanham o cliente até a venda e depois dela</li>
-        </ul>
+    <div class="offer-band reveal" id="offerBand">
+      <div class="offer-board" id="offerBoard" data-active="1" tabindex="0" aria-label="Sem a estrutura certa ou com a deviego serviços. Use as setas para mudar o destaque.">
+        <div class="offer-pills offer-rise" style="--od:.04s" role="tablist" aria-label="Comparação">
+          <button type="button" role="tab" data-pick="0">Sem a estrutura certa</button>
+          <button type="button" role="tab" data-pick="1" aria-selected="true">Com a deviego serviços</button>
+        </div>
+        <div class="offer-tray offer-rise" style="--od:.12s">
+          <div class="offer-sheet" id="offerSheet">
+            <div class="offer-focus" id="offerFocus" aria-hidden="true"></div>
+            <div class="offer-table-wrap">
+              <table class="offer-table">
+                <caption class="sr">Sem a estrutura certa e com a deviego serviços</caption>
+                <thead><tr>
+                  <th scope="col">Situação</th>
+                  <th scope="col" data-col="0"><span class="offer-badge">Sem a estrutura certa</span></th>
+                  <th scope="col" data-col="1" class="is-on"><span class="offer-badge">Com a deviego serviços</span></th>
+                </tr></thead>
+                <tbody>
+                  <tr><th scope="row">01</th><td data-col="0">Cliente procura no Google e encontra o concorrente</td><td data-col="1" class="is-on">Presença profissional que passa confiança no primeiro clique</td></tr>
+                  <tr><th scope="row">02</th><td data-col="0">Mensagens sem resposta viram vendas perdidas</td><td data-col="1" class="is-on">Tráfego e SEO levando pessoas certas até você</td></tr>
+                  <tr><th scope="row">03</th><td data-col="0">Anúncios rodando sem página preparada para converter</td><td data-col="1" class="is-on">Atendimento automático que responde na hora, inclusive fora do horário</td></tr>
+                  <tr><th scope="row">04</th><td data-col="0">Tudo manual: follow-up, agenda e pós-venda dependem de lembrar</td><td data-col="1" class="is-on">Fluxos com IA que acompanham o cliente até a venda e depois dela</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -176,10 +189,15 @@
 <!-- ===================== SERVIÇOS ===================== -->
 <section class="pad alt" id="servicos">
   <div class="container">
-    <div class="sec-head wide reveal">
-      <span class="eyebrow">Serviços</span>
-      <h2>Um sistema completo <span class="hl">para atrair, converter e fidelizar</span></h2>
-      <p>Cada serviço resolve uma etapa do crescimento. Sozinhos, já fazem diferença. Juntos, formam uma máquina de aquisição de clientes.</p>
+    <div class="sec-head split reveal">
+      <div>
+        <span class="eyebrow">Serviços</span>
+        <h2>Um sistema completo <span class="hl">para atrair, converter e fidelizar</span></h2>
+      </div>
+      <div class="sec-aside">
+        <p>Cada serviço resolve uma etapa do crescimento. Sozinhos, já fazem diferença. Juntos, formam uma máquina de aquisição de clientes.</p>
+        <a href="#" class="btn btn-wa js-wa" data-msg="Olá, Diego! Quero entender quais serviços fazem sentido para o meu negócio."><svg><use href="#i-wa"/></svg>Descobrir o que meu negócio precisa</a>
+      </div>
     </div>
 
     <div class="bento stagger">
@@ -252,9 +270,6 @@
       </article>
     </div>
 
-    <div style="text-align:center;margin-top:44px" class="reveal">
-      <a href="#" class="btn btn-wa btn-lg js-wa" data-msg="Olá, Diego! Quero entender quais serviços fazem sentido para o meu negócio."><svg><use href="#i-wa"/></svg>Descobrir o que meu negócio precisa</a>
-    </div>
   </div>
 </section>
 
@@ -268,27 +283,21 @@
     </div>
   </div>
 
-  <div class="marquee" aria-label="Projetos entregues">
-    <div class="marquee-track">
-      <!-- grupo 1 -->
-      <article class="pcard"><div class="pcard-media g1"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-radar"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Radar 2027</h3><p>Produto digital próprio, criado, publicado e vendido pela Kiwify — da página de vendas à entrega ao cliente.</p></div></article>
-      <article class="pcard"><div class="pcard-media g2"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-scale"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Radar Jurídico</h3><p>Produto digital voltado ao público jurídico, com estrutura de venda online e entrega automatizada.</p></div></article>
-      <article class="pcard"><div class="pcard-media g3"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-heart-handshake"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Treino Mãe Ativa</h3><p>Produto digital de treino pensado para mães, com posicionamento claro para um público específico.</p></div></article>
-      <article class="pcard"><div class="pcard-media g4"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-dumbbell"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Muscle Fitness 150</h3><p>Produto digital de fitness vendido online, com página de oferta e checkout integrados.</p></div></article>
-      <article class="pcard"><div class="pcard-media g5"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-scissors"/></svg></div></div><div class="pcard-body"><div class="cat">Plataforma · Landing page</div><h3>Barber Agência</h3><p>Plataforma para barbearias com agenda online, fila por QR code e financeiro, apresentada em uma landing page própria.</p></div></article>
-      <article class="pcard"><div class="pcard-media g6"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-tv"/></svg></div></div><div class="pcard-body"><div class="cat">Projeto digital</div><h3>IPTV</h3><p>Projeto digital entregue no segmento de streaming, com presença online e estrutura de venda.</p></div></article>
-      <!-- grupo 2 (duplicado para o loop contínuo) -->
-      <div class="dup" aria-hidden="true" style="display:contents">
-      <article class="pcard"><div class="pcard-media g1"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-radar"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Radar 2027</h3><p>Produto digital próprio, criado, publicado e vendido pela Kiwify — da página de vendas à entrega ao cliente.</p></div></article>
-      <article class="pcard"><div class="pcard-media g2"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-scale"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Radar Jurídico</h3><p>Produto digital voltado ao público jurídico, com estrutura de venda online e entrega automatizada.</p></div></article>
-      <article class="pcard"><div class="pcard-media g3"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-heart-handshake"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Treino Mãe Ativa</h3><p>Produto digital de treino pensado para mães, com posicionamento claro para um público específico.</p></div></article>
-      <article class="pcard"><div class="pcard-media g4"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-dumbbell"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Muscle Fitness 150</h3><p>Produto digital de fitness vendido online, com página de oferta e checkout integrados.</p></div></article>
-      <article class="pcard"><div class="pcard-media g5"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-scissors"/></svg></div></div><div class="pcard-body"><div class="cat">Plataforma · Landing page</div><h3>Barber Agência</h3><p>Plataforma para barbearias com agenda online, fila por QR code e financeiro, apresentada em uma landing page própria.</p></div></article>
-      <article class="pcard"><div class="pcard-media g6"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-tv"/></svg></div></div><div class="pcard-body"><div class="cat">Projeto digital</div><h3>IPTV</h3><p>Projeto digital entregue no segmento de streaming, com presença online e estrutura de venda.</p></div></article>
+  <div class="prod-stage reveal" id="produtos">
+    <div class="prod-loop" role="region" aria-label="Produtos digitais: Radar 2027, Radar Jurídico, Treino Mãe Ativa e Muscle Fitness 150">
+      <div class="prod-track">
+        <div class="prod-set"><article class="pcard" tabindex="0"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-radar"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Radar 2027</h3><p>Produto digital próprio, criado, publicado e vendido pela Kiwify — da página de vendas à entrega ao cliente.</p></div></article><article class="pcard" tabindex="0"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-scale"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Radar Jurídico</h3><p>Produto digital voltado ao público jurídico, com estrutura de venda online e entrega automatizada.</p></div></article><article class="pcard" tabindex="0"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-heart-handshake"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Treino Mãe Ativa</h3><p>Produto digital de treino pensado para mães, com posicionamento claro para um público específico.</p></div></article><article class="pcard" tabindex="0"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-dumbbell"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Muscle Fitness 150</h3><p>Produto digital de fitness vendido online, com página de oferta e checkout integrados.</p></div></article></div>
+        <div class="prod-set" aria-hidden="true"><article class="pcard" tabindex="-1"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-radar"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Radar 2027</h3><p>Produto digital próprio, criado, publicado e vendido pela Kiwify — da página de vendas à entrega ao cliente.</p></div></article><article class="pcard" tabindex="-1"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-scale"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Radar Jurídico</h3><p>Produto digital voltado ao público jurídico, com estrutura de venda online e entrega automatizada.</p></div></article><article class="pcard" tabindex="-1"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-heart-handshake"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Treino Mãe Ativa</h3><p>Produto digital de treino pensado para mães, com posicionamento claro para um público específico.</p></div></article><article class="pcard" tabindex="-1"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-dumbbell"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Muscle Fitness 150</h3><p>Produto digital de fitness vendido online, com página de oferta e checkout integrados.</p></div></article></div>
       </div>
     </div>
+    <p class="marquee-hint"><svg><use href="#i-repeat"/></svg><span class="d-only">Passe o mouse para pausar o carrossel</span><span class="m-only">Toque e segure para pausar o carrossel</span></p>
   </div>
-  <div class="container"><p class="marquee-hint"><svg><use href="#i-repeat"/></svg><span class="d-only">Passe o mouse para pausar o carrossel</span><span class="m-only">Toque e segure para pausar o carrossel</span></p></div>
+  <div class="container">
+    <div class="other-work reveal">
+      <article class="pcard" tabindex="0"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-scissors"/></svg></div></div><div class="pcard-body"><div class="cat">Plataforma · Landing page</div><h3>Barber Agência</h3><p>Plataforma para barbearias com agenda online, fila por QR code e financeiro, apresentada em uma landing page própria.</p></div></article>
+      <article class="pcard" tabindex="0"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-tv"/></svg></div></div><div class="pcard-body"><div class="cat">Projeto digital</div><h3>IPTV</h3><p>Projeto digital entregue no segmento de streaming, com presença online e estrutura de venda.</p></div></article>
+    </div>
+  </div>
 </section>
 
 <!-- ===================== COMO FUNCIONA ===================== -->
@@ -299,11 +308,19 @@
       <h2>Do primeiro contato<br><span class="hl">ao resultado</span></h2>
       <p>Um processo simples e transparente, começando por uma conversa no WhatsApp.</p>
     </div>
-    <div class="timeline stagger" id="timeline">
+    <div class="how">
+    <div class="timeline stagger" id="timeline" role="tablist" aria-label="Etapas">
       <div class="tstep reveal" style="--i:0"><div class="dot"><svg><use href="#i-search"/></svg></div><div class="card"><span class="n">ETAPA 01</span><h3>Diagnóstico</h3><p>Você conta sobre o seu negócio, seus objetivos e o que hoje trava o crescimento.</p></div></div>
       <div class="tstep reveal" style="--i:1"><div class="dot"><svg><use href="#i-map-pin"/></svg></div><div class="card"><span class="n">ETAPA 02</span><h3>Estratégia e proposta</h3><p>Montamos o plano com os serviços certos para o seu momento e enviamos uma proposta clara.</p></div></div>
       <div class="tstep reveal" style="--i:2"><div class="dot"><svg><use href="#i-rocket"/></svg></div><div class="card"><span class="n">ETAPA 03</span><h3>Execução</h3><p>Criamos, configuramos e colocamos no ar: site, páginas, campanhas, SEO e automações.</p></div></div>
       <div class="tstep reveal" style="--i:3"><div class="dot"><svg><use href="#i-chart-no-axes-combined"/></svg></div><div class="card"><span class="n">ETAPA 04</span><h3>Otimização</h3><p>Acompanhamos os resultados e ajustamos o que for preciso para crescer com consistência.</p></div></div>
+    </div>
+    <div class="how-demo" id="howDemo" aria-live="polite">
+      <span class="n" data-how="n">ETAPA 01</span>
+      <h3 data-how="title">Diagnóstico</h3>
+      <p data-how="text">Você conta sobre o seu negócio, seus objetivos e o que hoje trava o crescimento.</p>
+      <div class="how-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+    </div>
     </div>
   </div>
 </section>
@@ -385,11 +402,16 @@
   <div class="container">
     <div class="final-box reveal">
       <div class="grid-bg"></div>
+      <div class="grain" aria-hidden="true"></div>
+      <div class="beams" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
       <div style="position:relative">
         <span class="eyebrow">Próximo passo</span>
         <h2>Seu próximo cliente pode estar<br><span class="hl">a uma conversa de distância</span></h2>
         <p>Conte sobre o seu negócio e receba uma proposta pensada para o seu momento. Sem compromisso — só clareza sobre o que a tecnologia pode fazer por você.</p>
-        <a href="#" class="btn btn-wa btn-lg js-wa" data-msg="Olá, Diego! Quero uma proposta para fazer meu negócio crescer com tecnologia."><svg><use href="#i-wa"/></svg>Pedir minha proposta no WhatsApp<svg class="arr"><use href="#i-arrow-right"/></svg></a>
+        <div class="hero-ctas">
+          <a href="#" class="btn btn-wa btn-lg js-wa" data-msg="Olá, Diego! Quero uma proposta para fazer meu negócio crescer com tecnologia."><svg><use href="#i-wa"/></svg>Pedir minha proposta no WhatsApp<svg class="arr"><use href="#i-arrow-right"/></svg></a>
+          <a href="#portfolio" class="btn btn-ghost btn-lg">Ver projetos entregues</a>
+        </div>
         <ul class="trust">
           <li><svg><use href="#i-users"/></svg>+3.000 clientes atendidos</li>
           <li><svg><use href="#i-target"/></svg>Proposta sob medida</li>
@@ -403,45 +425,58 @@
 </main>
 
 <!-- ===================== FOOTER ===================== -->
-<footer>
-  <div class="container">
-    <div class="foot-grid">
-      <div>
-        <a href="#topo" class="brand" style="margin-bottom:14px"><span class="logo">D</span><span><b>deviego</b> <small>serviços</small></span></a>
-        <p style="color:var(--muted);font-size:14px;max-width:300px">Tecnologia para gerar resultado em qualquer negócio: crescimento, faturamento e aquisição de clientes.</p>
+<footer class="site-foot" id="siteFoot">
+  <canvas class="foot-mist" id="footMist" aria-hidden="true"></canvas>
+  <div class="site-foot-inner">
+    <div class="foot-top">
+      <div class="reveal">
+        <a href="#topo" class="brand"><span class="logo">D</span><span><b>deviego</b> <small>serviços</small></span></a>
+        <p class="foot-brand">Tecnologia para gerar resultado em qualquer negócio: crescimento, faturamento e aquisição de clientes.</p>
       </div>
-      <div>
-        <h4>Serviços</h4>
-        <ul>
-          <li><a href="#criacao-de-sites">Criação de sites</a></li>
-          <li><a href="#landing-pages">Landing pages</a></li>
-          <li><a href="#trafego-pago">Tráfego pago</a></li>
-          <li><a href="#seo-google">Posicionamento no Google</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Automações</h4>
-        <ul>
-          <li><a href="#automacao-atendimento">Atendimento</a></li>
-          <li><a href="#automacao-vendas">Vendas</a></li>
-          <li><a href="#automacao-pos-venda">Pós-venda</a></li>
-          <li><a href="#ia-fluxos">Fluxos com IA</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Contato</h4>
-        <ul>
-          <li><a href="#" class="js-wa">WhatsApp Business</a></li>
-          <li><a href="#portfolio">Portfólio</a></li>
-          <li><a href="#faq">Dúvidas frequentes</a></li>
-        </ul>
+      <div class="foot-cols">
+        <div class="reveal">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="#criacao-de-sites">Criação de sites</a></li>
+            <li><a href="#landing-pages">Landing pages</a></li>
+            <li><a href="#trafego-pago">Tráfego pago</a></li>
+            <li><a href="#seo-google">Posicionamento no Google</a></li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <h4>Automações</h4>
+          <ul>
+            <li><a href="#automacao-atendimento">Atendimento</a></li>
+            <li><a href="#automacao-vendas">Vendas</a></li>
+            <li><a href="#automacao-pos-venda">Pós-venda</a></li>
+            <li><a href="#ia-fluxos">Fluxos com IA</a></li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <h4>Página</h4>
+          <ul>
+            <li><a href="#como-funciona">Como funciona</a></li>
+            <li><a href="#beneficios">Benefícios</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#faq">Dúvidas frequentes</a></li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="#" class="js-wa">WhatsApp Business</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#faq">Dúvidas frequentes</a></li>
+          </ul>
+        </div>
       </div>
     </div>
-    <div class="foot-bottom">
+    <div class="foot-legal reveal">
       <span>© <span id="year"></span> deviego serviços · Diego Domingues. Todos os direitos reservados.</span>
       <span>Feito com tecnologia para gerar resultado.</span>
     </div>
   </div>
+  <p class="foot-word reveal" id="footWord" aria-hidden="true"><span class="mk">d</span><span class="mk">e</span><span class="mk">v</span><span class="mk">i</span><span class="mk">e</span><span class="mk">g</span><span class="mk">o</span></p>
 </footer>
 
 <!-- WhatsApp flutuante -->
