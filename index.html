@@ -18,14 +18,14 @@
 </script>
 <!-- Tema salvo (aplicado antes da pintura para evitar piscar) -->
 <script>
-  try { if (localStorage.getItem("deviego-theme") === "light") document.documentElement.setAttribute("data-theme", "light"); } catch (e) {}
+  try { if (localStorage.getItem("deviego-theme") === "dark") document.documentElement.setAttribute("data-theme", "dark"); } catch (e) {}
 </script>
 
 <title>deviego serviços | Tecnologia que gera resultado para o seu negócio</title>
 <meta name="description" content="Sites, landing pages, tráfego pago, SEO no Google e automações com IA para atrair clientes, aumentar o faturamento e fazer seu negócio crescer — em qualquer área. Mais de 3.000 clientes atendidos. Peça sua proposta pelo WhatsApp.">
 <meta name="author" content="Diego Domingues — deviego serviços">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#0A1628">
+<meta name="theme-color" content="#F5F7FB">
 <link rel="canonical" href="https://www.deviegoservicos.com.br/"><!-- TODO: trocar pela URL final -->
 
 <!-- Open Graph -->
@@ -64,33 +64,33 @@
 }
 </script>
 <style>
-/* Typography and components adapted from the Barber Agência landing
-   (Big Shoulders Display + Inter, pill controls, inset cards, FAQ, CTA panel).
-   Palette stays deviego navy #0A1628 with a blue accent. */
+/* Light theme is the default. Dark is opt-in via data-theme="dark".
+   Inter Tight for titles, Inter for body. Green is WhatsApp only. */
 
 :root{
-  --bg:#0A1628;
-  --bg-2:#07111F;
-  --surface:#10203A;
-  --surface-2:#152848;
-  --border:#243656;
-  --border-soft:#1A2C4A;
-  --text:#F4F7FB;
-  --muted:#A7B6CC;
-  --muted-2:#7E8DA6;
-  --accent:#2F7BFF;
-  --accent-2:#5AA2FF;
-  --accent-light:#8FC0FF;
-  --accent-wash:rgba(47,123,255,.16);
-  --hl-1:#8FC0FF; --hl-2:#5AA2FF; --hl-3:#2F7BFF;
-  --grid-line:rgba(244,247,251,.07);
-  --header-bg:rgba(10,22,40,.82);
-  --card-grad-top:#132646; --card-grad-bot:#10203A;
-  --inset:#0A1628;
-  --shadow:0 8px 24px rgba(0,0,0,.18);
-  --shadow-lg:0 40px 90px -40px rgba(0,0,0,.7);
-  --ok:#08D48B;
-  --danger:#FF385C;
+  --bg:#F5F7FB;
+  --bg-2:#EEF2F8;
+  --surface:#EAF0FA;
+  --surface-2:#FFFFFF;
+  --border:#D9E0EC;
+  --border-soft:#E6EBF3;
+  --text:#1E2A44;
+  --muted:#4B5A75;
+  --muted-2:#4B5A75;
+  --accent:#2456C4;
+  --accent-2:#2456C4;
+  --accent-light:#2456C4;
+  --accent-wash:rgba(36,86,196,.10);
+  --on-accent:#FFFFFF;
+  --hl-1:#2456C4; --hl-2:#3A6AD0; --hl-3:#2456C4;
+  --grid-line:rgba(30,42,68,.06);
+  --header-bg:rgba(245,247,251,.9);
+  --card-grad-top:#FFFFFF; --card-grad-bot:#EAF0FA;
+  --inset:#F5F7FB;
+  --shadow:none;
+  --shadow-lg:none;
+  --ok:#2456C4;
+  --danger:#9E2340;
   --wa:#25D366; --wa-dark:#1EBE57;
   --display:"Inter Tight",Inter,sans-serif;
   --tight:"Inter Tight",Inter,sans-serif;
@@ -98,32 +98,31 @@
   --radius:28px;
   --radius-md:8px;
   --max:1180px;
-  color-scheme:dark;
-}
-:root[data-theme="light"]{
-  --bg:#F6F8FC;
-  --bg-2:#EEF2F8;
-  --surface:#FFFFFF;
-  --surface-2:#F3F6FB;
-  --border:#D5DEEC;
-  --border-soft:#E6ECF5;
-  --text:#0A1628;
-  --muted:#3E516C;
-  --muted-2:#64748B;
-  --accent:#2F7BFF;
-  --accent-2:#1D4ED8;
-  --accent-light:#2F7BFF;
-  --accent-wash:rgba(47,123,255,.12);
-  --hl-1:#2F7BFF; --hl-2:#5AA2FF; --hl-3:#2F7BFF;
-  --grid-line:rgba(10,22,40,.06);
-  --header-bg:rgba(246,248,252,.86);
-  --card-grad-top:#FFFFFF; --card-grad-bot:#F7F9FD;
-  --inset:#F3F6FB;
-  --shadow:0 8px 24px rgba(10,22,40,.08);
-  --shadow-lg:0 40px 80px -40px rgba(10,22,40,.22);
-  --ok:#0A8F5F;
-  --danger:#B31935;
   color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#16233D;
+  --bg-2:#121E36;
+  --surface:#1D2D4C;
+  --surface-2:#243656;
+  --border:#2C3E60;
+  --border-soft:#243656;
+  --text:#F2F5FB;
+  --muted:#B9C5DA;
+  --muted-2:#B9C5DA;
+  --accent:#8FB8FF;
+  --accent-2:#8FB8FF;
+  --accent-light:#8FB8FF;
+  --accent-wash:rgba(143,184,255,.16);
+  --on-accent:#16233D;
+  --hl-1:#D5E4FF; --hl-2:#8FB8FF; --hl-3:#6A9AE8;
+  --grid-line:rgba(242,245,251,.07);
+  --header-bg:rgba(22,35,61,.9);
+  --card-grad-top:#1D2D4C; --card-grad-bot:#16233D;
+  --inset:#121E36;
+  --ok:#8FB8FF;
+  --danger:#FFB3C0;
+  color-scheme:dark;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:96px;overflow-x:hidden}
@@ -146,17 +145,14 @@ svg.ic-svg, .ic svg, .use-ic{width:1em;height:1em}
 .grain{pointer-events:none;position:absolute;inset:0;opacity:.28;mix-blend-mode:overlay;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
 .beams{pointer-events:none;position:absolute;inset:0;overflow:hidden}
-.beams i{position:absolute;top:8%;bottom:8%;width:10px;border-radius:999px;background:linear-gradient(to bottom,transparent,rgba(47,123,255,.05) 18%,rgba(143,192,255,.55) 50%,rgba(47,123,255,.08) 82%,transparent);filter:blur(.2px);opacity:.45;animation:beam 7s ease-in-out infinite;animation-delay:calc(var(--d,0) * -1.3s)}
+.beams i{position:absolute;top:8%;bottom:8%;width:1px;border-radius:0;background:var(--accent);opacity:.18;filter:none;animation:none}
 .beams i:nth-child(1){left:12%;--d:0}
 .beams i:nth-child(2){left:27%;--d:1}
 .beams i:nth-child(3){left:44%;--d:2}
 .beams i:nth-child(4){left:61%;--d:3}
 .beams i:nth-child(5){left:78%;--d:4}
 .beams i:nth-child(6){left:90%;--d:5}
-.glow{position:absolute;pointer-events:none;border-radius:50%;filter:blur(40px);opacity:.8}
-.glow-a{width:min(760px,100%);height:420px;left:50%;top:-160px;transform:translateX(-50%);background:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--accent-2) 42%,transparent),transparent 70%)}
-.glow-b{width:360px;height:360px;right:-120px;top:280px;background:radial-gradient(circle,color-mix(in srgb,var(--accent-light) 24%,transparent),transparent 70%);opacity:.5}
-:root[data-theme="light"] .glow{opacity:.45}
+.glow{display:none}
 
 h1,h2,.display{font-family:var(--display);font-weight:600;text-transform:none;letter-spacing:-.04em;line-height:1.05}
 h2{font-size:clamp(32px,4vw,48px);text-wrap:balance}
@@ -164,8 +160,8 @@ h2{font-size:clamp(32px,4vw,48px);text-wrap:balance}
 @supports ((-webkit-background-clip:text) or (background-clip:text)){
   .hl{background-image:linear-gradient(100deg,var(--hl-1) 0%,var(--hl-2) 55%,var(--hl-3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 }
-.eyebrow{display:inline-flex;align-items:center;gap:8px;width:max-content;padding:6px 12px 6px 10px;border-radius:999px;border:1px solid var(--border);background:var(--surface);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 10px 18px -14px rgba(0,0,0,.6);font-size:12px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--text)}
-.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 8px var(--accent-2);flex:none}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;width:max-content;padding:6px 12px 6px 10px;border-radius:999px;border:1px solid var(--border);background:var(--surface);box-shadow:none;font-size:12px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--text)}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:none;flex:none}
 .lead{color:var(--muted);font-size:16px;line-height:1.55;max-width:640px}
 .lead b{color:var(--text);font-weight:700}
 .sec-head{max-width:680px;margin-bottom:40px;display:flex;flex-direction:column;gap:12px}
@@ -190,13 +186,12 @@ h2{font-size:clamp(32px,4vw,48px);text-wrap:balance}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;font-weight:600;font-size:15px;line-height:1.2;padding:15px 30px;transition:background .2s,border-color .2s,color .2s,box-shadow .2s,transform .2s;border:1px solid transparent;cursor:pointer;white-space:nowrap}
 .btn svg{width:16px;height:16px;flex:none}
-.btn-primary{background:linear-gradient(180deg,#6AADFF,#2F7BFF);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 10px 22px -12px rgba(47,123,255,.9)}
-.btn-primary:hover{background:linear-gradient(180deg,#8FC0FF,#2F7BFF);transform:translateY(-1px)}
-.btn-wa{background:linear-gradient(180deg,#3EE57A,#25D366);color:#05230E;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 10px 22px -12px rgba(37,211,102,.85);font-weight:600}
-.btn-wa:hover{background:linear-gradient(180deg,#5EED90,#1EBE57);color:#04180C;transform:translateY(-1px)}
-.btn-ghost{background:rgba(255,255,255,.03);border-color:var(--border);color:var(--text);font-weight:600;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
-.btn-ghost:hover{border-color:var(--accent-light);color:var(--accent-light);transform:translateY(-1px)}
-:root[data-theme="light"] .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.btn-primary{background:var(--accent);color:var(--on-accent);box-shadow:none}
+.btn-primary:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-wa{background:var(--wa);color:#05230E;box-shadow:none;font-weight:600}
+.btn-wa:hover{background:var(--wa-dark);color:#04180C;transform:translateY(-1px)}
+.btn-ghost{background:transparent;border-color:var(--border);color:var(--text);font-weight:600;box-shadow:none}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
 .btn-sm{padding:10px 16px;font-size:14px}
 .btn-lg{padding:15px 30px;font-size:15px}
 .btn .arr{transition:transform .2s}
@@ -210,15 +205,14 @@ h2{font-size:clamp(32px,4vw,48px);text-wrap:balance}
 .brand small{color:var(--text);font-weight:600;letter-spacing:-.03em;text-transform:none;font-size:18px;font-family:var(--display);margin-left:4px}
 .nav-links{display:flex;gap:2px;font-size:14px;color:var(--muted)}
 .nav-links a{padding:8px 14px;border-radius:999px;transition:background .2s,color .2s;white-space:nowrap}
-.nav-links a:hover{background:var(--accent-wash);color:var(--accent-light)}
-:root[data-theme="light"] .nav-links a:hover{color:var(--accent)}
+.nav-links a:hover{background:var(--accent-wash);color:var(--accent)}
 .nav-cta{display:flex;align-items:center;gap:10px}
 .theme-toggle{width:36px;height:36px;border-radius:var(--radius-md);border:1px solid var(--border);background:var(--surface);color:var(--muted);display:grid;place-items:center;cursor:pointer;transition:border-color .2s,color .2s}
 .theme-toggle:hover{border-color:var(--accent-light);color:var(--accent-light)}
 .theme-toggle svg{width:18px;height:18px}
-.theme-toggle .i-sun{display:none}
-:root[data-theme="light"] .theme-toggle .i-sun{display:block}
-:root[data-theme="light"] .theme-toggle .i-moon{display:none}
+.theme-toggle .i-moon{display:none}
+:root[data-theme="dark"] .theme-toggle .i-sun{display:none}
+:root[data-theme="dark"] .theme-toggle .i-moon{display:block}
 .burger{display:none;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);width:36px;height:36px;color:var(--text);align-items:center;justify-content:center;cursor:pointer}
 .burger svg{width:18px;height:18px}
 @media(max-width:1100px){.nav-links{display:none}.burger{display:flex}}
@@ -239,9 +233,8 @@ h2{font-size:clamp(32px,4vw,48px);text-wrap:balance}
 .hero .container{position:relative;text-align:center}
 .hero-glow{position:absolute;left:50%;top:20px;transform:translateX(-50%);width:min(900px,100%);height:360px;pointer-events:none;background:radial-gradient(ellipse at 50% 0%,var(--accent-wash),transparent 70%)}
 .pill{position:relative;display:inline-flex;align-items:center;gap:10px;padding:6px 16px;border-radius:999px;border:1px solid var(--border);background:var(--surface);font-size:13px;color:var(--muted);margin-bottom:24px}
-.pill .dot{width:7px;height:7px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 8px var(--accent-2);flex:none}
-.pill b{color:var(--accent-light);font-weight:700}
-:root[data-theme="light"] .pill b{color:var(--accent)}
+.pill .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:none;flex:none}
+.pill b{color:var(--accent);font-weight:700}
 .hero h1{position:relative;font-size:clamp(36px,5vw,64px);line-height:1.02;letter-spacing:-.045em;margin:0 auto 20px;font-weight:600;max-width:920px}
 .hero h1 .l1{display:block;color:var(--text)}
 .hero h1 .l2{display:block}
@@ -291,7 +284,7 @@ h2{font-size:clamp(32px,4vw,48px);text-wrap:balance}
 .float-card .ic svg{width:17px;height:17px}
 .float-card b{display:block;font-size:13px;font-weight:700}
 .float-card small{color:var(--muted)}
-.hero-visual::before{content:"";position:absolute;left:8%;right:8%;top:30px;bottom:-10px;border-radius:40px;background:color-mix(in srgb,var(--accent) 28%,transparent);filter:blur(48px);opacity:.55;pointer-events:none}
+.hero-visual::before{display:none}
 .fc-1,.fc-2{display:flex;position:relative;left:auto;right:auto;top:auto;bottom:auto;width:min(280px,100%)}
 .fc-2{animation-delay:-2.3s}
 .fc-2 .ic{background:var(--accent-wash);color:var(--accent-light)}
@@ -333,9 +326,9 @@ h2{font-size:clamp(32px,4vw,48px);text-wrap:balance}
 .logo-media .lg-veadin{max-height:92px}
 .logo-media .lg-neoage{max-height:52px;max-width:92%}
 .logo-media .lg-sbt{max-height:96px}
-.logo-light{display:none!important}
-:root[data-theme="light"] .logo-light{display:block!important}
-:root[data-theme="light"] .logo-dark{display:none!important}
+.logo-dark{display:none!important}
+:root[data-theme="dark"] .logo-light{display:none!important}
+:root[data-theme="dark"] .logo-dark{display:block!important}
 .logo-item .cap{display:flex;flex-direction:column;gap:2px}
 .logo-item .cap b{font-size:14px;font-weight:700}
 .logo-item .cap small{font-size:12px;color:var(--muted-2);line-height:1.4}
@@ -463,8 +456,7 @@ h2{font-size:clamp(32px,4vw,48px);text-wrap:balance}
 .about-second .cap{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(180deg,transparent,rgba(10,22,40,.9));color:#fff;font-size:13px;font-weight:700;line-height:1.35}
 .about-second .cap span{display:block;font-weight:400;color:#C5D4EA;font-size:12px}
 .about h2{margin:12px 0 0}
-.about .role{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:var(--accent-light);margin:4px 0 14px}
-:root[data-theme="light"] .about .role{color:var(--accent)}
+.about .role{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:var(--accent);margin:4px 0 14px}
 .about .role svg{width:17px;height:17px}
 .stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .stack li{padding:7px 12px;border-radius:var(--radius-md);border:1px solid var(--border);background:var(--surface);font-size:13px;font-weight:600;color:var(--text)}
@@ -478,8 +470,7 @@ h2{font-size:clamp(32px,4vw,48px);text-wrap:balance}
 
 .faq{max-width:900px;margin:0 auto;display:grid;gap:10px}
 details{border:1px solid var(--border);border-radius:var(--radius-md);background:var(--surface);overflow:hidden;transition:border-color .2s}
-details[open],details:hover{border-color:var(--accent-light)}
-:root[data-theme="light"] details[open],:root[data-theme="light"] details:hover{border-color:var(--accent)}
+details[open],details:hover{border-color:var(--border)}
 summary{list-style:none;cursor:pointer;padding:18px 22px;font-weight:600;font-size:15px;display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:left}
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";font-family:var(--ui);font-size:22px;line-height:1;color:var(--accent-light);font-weight:400;flex:none}
@@ -692,6 +683,97 @@ footer.site-foot{position:relative;isolation:isolate;display:flex;flex-direction
 .prod-stage .marquee-hint{color:var(--muted-2)}
 .pcard:focus-visible{outline-color:var(--accent-2)}
 .other-work .pcard{background:var(--surface);color:var(--text);border:1px solid var(--border)}
+
+/* Theme pass: both palettes, flat surfaces, service timeline, icon lists. */
+.float-card{box-shadow:none}
+.cred-num,.cred-copy,.logo-item{background:transparent;box-shadow:none;border-radius:0;border:0;border-top:1px solid var(--border)}
+.logo-item:hover{border-color:var(--border)}
+.about-main,.about-second{box-shadow:none}
+.stack{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.stack li{padding:12px 16px 12px 0;border:0;border-top:1px solid var(--border);border-radius:0;background:transparent;font-weight:500}
+details{border:0;border-radius:0;background:transparent;border-bottom:1px solid var(--border)}
+.final-box{background:transparent;color:inherit;border:0;box-shadow:none;border-radius:0;padding:8px 0 0}
+.final-box::before,.final-box > .grid-bg,.final-box > .grain,.final-box > .beams{display:none}
+.final-box .eyebrow{color:var(--text);background:var(--surface)}
+.final-box .hl{background-image:linear-gradient(100deg,var(--hl-1),var(--hl-2) 55%,var(--hl-3))}
+.final-box p,.final-box .trust li{color:var(--muted)}
+.final-box .btn-ghost{color:var(--text);border-color:var(--border);background:transparent}
+.final-box .btn-ghost:hover{color:var(--accent);border-color:var(--accent)}
+.final-box .trust svg{color:var(--accent)}
+.wa-float a{color:#05230E;box-shadow:none}
+.wa-float a::before{display:none}
+
+.offer-tray{background:transparent;box-shadow:none;border:1px solid var(--border);border-radius:16px}
+.offer-sheet{background:var(--bg);box-shadow:none}
+.offer-focus{background:var(--accent);box-shadow:none}
+.offer-table th,.offer-table td{color:var(--muted);border-bottom-color:var(--border)}
+.offer-table th:first-child,.offer-table td:first-child{color:var(--text)}
+.offer-board.is-ready .is-on{color:var(--on-accent);border-bottom-color:color-mix(in srgb,var(--on-accent) 28%,transparent)}
+.offer-board.is-ready tr.is-row .is-on{background:transparent}
+.offer-table tbody tr.is-row > *{background:var(--accent-wash)}
+.offer-badge{background:var(--surface);color:var(--text);box-shadow:none}
+.offer-pills button{background:var(--surface);color:var(--text);box-shadow:none;border:1px solid var(--border)}
+.offer-pills button[aria-selected="true"]{background:var(--accent);color:var(--on-accent)}
+.tick{background:var(--accent);color:var(--on-accent)}
+.offer-board.is-ready .is-on .tick{background:var(--on-accent);color:var(--accent)}
+
+footer.site-foot{background:var(--bg);color:var(--text);border-top:1px solid var(--border)}
+.site-foot .brand,.site-foot .brand small{color:var(--text)}
+.site-foot .brand .logo{background:var(--accent);color:var(--on-accent)}
+.site-foot .foot-brand{color:var(--muted)}
+.site-foot h4{color:var(--muted)}
+.site-foot li a{color:var(--text)}
+.site-foot li a:hover{color:var(--accent)}
+.foot-legal{color:var(--muted)}
+.foot-word .mk{background-image:linear-gradient(180deg,var(--text) 10%,transparent 100%)}
+
+.journey{position:relative;margin-top:12px}
+.journey-stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;list-style:none;position:relative}
+.journey-line{position:absolute;top:21px;left:6%;right:6%;height:1px;background:var(--border);transform:scaleX(0);transform-origin:left center;transition:transform .9s cubic-bezier(.22,1,.36,1);z-index:0}
+.journey.is-in .journey-line{transform:scaleX(1)}
+.stage-head{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:8px;position:relative;z-index:1}
+.stage-node{width:42px;height:42px;border-radius:50%;border:1px solid var(--border);background:var(--bg-2);color:var(--text);display:grid;place-items:center;font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.04em;opacity:0;transform:scale(.86);transition:opacity .45s ease,transform .45s ease}
+.journey.is-in .stage-node{opacity:1;transform:none}
+.journey.is-in .stage:nth-child(2) .stage-node{transition-delay:.12s}
+.journey.is-in .stage:nth-child(3) .stage-node{transition-delay:.24s}
+.stage-head h3{font-family:var(--display);font-weight:600;font-size:28px;letter-spacing:-.04em;text-transform:none;line-height:1}
+
+.icon-list{display:grid;grid-template-columns:1fr 1fr;list-style:none}
+.stage .icon-list{grid-template-columns:1fr}
+.icon-list > li{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start;padding:16px 22px 16px 0;border-top:1px solid var(--border);background:transparent;box-shadow:none}
+.icon-list .line-ic{width:22px;height:22px;color:var(--accent);margin-top:2px}
+.icon-list h3,.icon-list h4{font-family:var(--ui);font-size:16px;font-weight:600;letter-spacing:0;text-transform:none;line-height:1.3}
+.icon-list .cat{font-size:12px;font-weight:600;color:var(--accent);margin-bottom:4px}
+.icon-list p{color:var(--muted);font-size:14px;line-height:1.5;margin-top:4px}
+.icon-list .checks{margin-top:8px;display:grid;gap:4px}
+.icon-list .checks li{color:var(--muted);font-size:13px;line-height:1.45;padding-left:0}
+.icon-list .more{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-size:14px;font-weight:600;color:var(--accent)}
+.icon-list .more svg{width:15px;height:15px}
+
+.steps{list-style:none;position:relative;max-width:760px;margin-left:8px}
+.steps::before{content:"";position:absolute;left:20px;top:8px;bottom:8px;width:1px;background:var(--border);transform:scaleY(0);transform-origin:top;transition:transform .9s cubic-bezier(.22,1,.36,1)}
+.steps.is-in::before{transform:scaleY(1)}
+.steps li{display:grid;grid-template-columns:42px 1fr;gap:16px;padding:0 0 28px;position:relative}
+.steps .n{width:42px;height:42px;border-radius:50%;border:1px solid var(--border);background:var(--bg-2);display:grid;place-items:center;font-family:var(--display);font-weight:600;font-size:13px;position:relative;z-index:1;opacity:0;transform:scale(.86);transition:opacity .4s ease,transform .4s ease}
+.steps.is-in .n{opacity:1;transform:none}
+.steps.is-in li:nth-child(2) .n{transition-delay:.1s}
+.steps.is-in li:nth-child(3) .n{transition-delay:.2s}
+.steps.is-in li:nth-child(4) .n{transition-delay:.3s}
+.steps h3{font-family:var(--ui);font-size:18px;font-weight:600;letter-spacing:0;text-transform:none;line-height:1.3}
+.steps .k{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--accent);margin-bottom:4px}
+.steps p{color:var(--muted);font-size:14px;line-height:1.5;margin-top:4px}
+
+@media(max-width:768px){
+  .journey-stages{grid-template-columns:1fr;gap:28px;padding-left:0}
+  .journey-line{top:21px;bottom:21px;left:20px;right:auto;width:1px;height:auto;transform:scaleY(0);transform-origin:top center}
+  .journey.is-in .journey-line{transform:scaleY(1)}
+  .stage-head{flex-direction:row;align-items:center}
+  .icon-list{grid-template-columns:1fr}
+  .stack{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  .journey-line,.steps::before,.stage-node,.steps .n{transition:none;transform:none;opacity:1}
+}
 </style>
 </head>
 <body>
@@ -962,80 +1044,98 @@ footer.site-foot{position:relative;isolation:isolate;display:flex;flex-direction
       </div>
     </div>
 
-    <div class="bento stagger">
-      <article class="svc wide reveal" id="criacao-de-sites">
-        <span class="num">01</span>
-        <div class="ic"><svg><use href="#i-globe"/></svg></div>
-        <h3>Criação de sites</h3>
-        <p>Sites profissionais, rápidos e feitos para celular, que apresentam sua empresa com autoridade e transformam visitantes em contatos.</p>
-        <ul><li><svg><use href="#i-check"/></svg>Design moderno alinhado à sua marca</li><li><svg><use href="#i-check"/></svg>Carregamento rápido e SEO técnico</li><li><svg><use href="#i-check"/></svg>Integração com WhatsApp e formulários</li></ul>
-        <a href="#" class="more js-wa" data-msg="Olá, Diego! Quero uma proposta para criação de site.">Quero um site <svg><use href="#i-arrow-right"/></svg></a>
-      </article>
-
-      <article class="svc wide reveal" id="landing-pages">
-        <span class="num">02</span>
-        <div class="ic"><svg><use href="#i-layout-template"/></svg></div>
-        <h3>Landing pages</h3>
-        <p>Páginas de venda focadas em uma única ação: gerar o contato, a venda ou o agendamento. Ideais para campanhas e lançamentos.</p>
-        <ul><li><svg><use href="#i-check"/></svg>Copy persuasiva orientada à conversão</li><li><svg><use href="#i-check"/></svg>Estrutura pensada para tráfego pago</li><li><svg><use href="#i-check"/></svg>Pronta para testes e otimizações</li></ul>
-        <a href="#" class="more js-wa" data-msg="Olá, Diego! Quero uma proposta para landing page.">Quero uma landing page <svg><use href="#i-arrow-right"/></svg></a>
-      </article>
-
-      <article class="svc wide reveal" id="trafego-pago">
-        <span class="num">03</span>
-        <div class="ic"><svg><use href="#i-megaphone"/></svg></div>
-        <h3>Tráfego pago</h3>
-        <p>Campanhas no Meta Ads e Google Ads para colocar sua oferta na frente de quem já tem interesse — com acompanhamento e ajustes contínuos.</p>
-        <ul><li><svg><use href="#i-check"/></svg>Segmentação do público certo</li><li><svg><use href="#i-check"/></svg>Criativos e ofertas testados</li><li><svg><use href="#i-check"/></svg>Otimização baseada em dados</li></ul>
-        <a href="#" class="more js-wa" data-msg="Olá, Diego! Quero uma proposta para tráfego pago.">Quero mais clientes <svg><use href="#i-arrow-right"/></svg></a>
-      </article>
-
-      <article class="svc wide reveal" id="seo-google">
-        <span class="num">04</span>
-        <div class="ic"><svg><use href="#i-search-check"/></svg></div>
-        <h3>Posicionamento no Google (SEO)</h3>
-        <p>Apareça quando o seu cliente pesquisa pelo que você oferece. SEO gera visitas qualificadas de forma consistente, sem depender só de anúncio.</p>
-        <ul><li><svg><use href="#i-check"/></svg>Otimização do site e do conteúdo</li><li><svg><use href="#i-check"/></svg>Google Meu Negócio e buscas locais</li><li><svg><use href="#i-check"/></svg>Estratégia de palavras-chave do seu nicho</li></ul>
-        <a href="#" class="more js-wa" data-msg="Olá, Diego! Quero uma proposta para posicionamento no Google (SEO).">Quero aparecer no Google <svg><use href="#i-arrow-right"/></svg></a>
-      </article>
-
-      <article class="svc reveal" id="automacao-atendimento">
-        <span class="num">05</span>
-        <div class="ic"><svg><use href="#i-messages-square"/></svg></div>
-        <h3>Automações de atendimento</h3>
-        <p>Respostas rápidas e organizadas no WhatsApp e outros canais, com triagem e encaminhamento automático.</p>
-        <a href="#" class="more js-wa" data-msg="Olá, Diego! Quero uma proposta para automação de atendimento.">Saiba mais <svg><use href="#i-arrow-right"/></svg></a>
-      </article>
-
-      <article class="svc reveal" id="automacao-vendas">
-        <span class="num">06</span>
-        <div class="ic"><svg><use href="#i-shopping-cart"/></svg></div>
-        <h3>Automações de venda</h3>
-        <p>Follow-ups, lembretes e sequências que mantêm o lead aquecido até o fechamento, sem depender da memória da equipe.</p>
-        <a href="#" class="more js-wa" data-msg="Olá, Diego! Quero uma proposta para automação de vendas.">Saiba mais <svg><use href="#i-arrow-right"/></svg></a>
-      </article>
-
-      <article class="svc reveal" id="automacao-pos-venda">
-        <span class="num">07</span>
-        <div class="ic"><svg><use href="#i-heart-handshake"/></svg></div>
-        <h3>Automações de pós-venda</h3>
-        <p>Onboarding, suporte, pesquisa de satisfação, recompra e indicação: o cliente bem cuidado volta e traz outros.</p>
-        <a href="#" class="more js-wa" data-msg="Olá, Diego! Quero uma proposta para automação de pós-venda.">Saiba mais <svg><use href="#i-arrow-right"/></svg></a>
-      </article>
-
-      <article class="svc reveal feature" id="ia-fluxos">
-        <span class="num">08</span>
-        <div class="ic"><svg><use href="#i-brain-circuit"/></svg></div>
-        <h3>Estratégias com fluxos usando IA</h3>
-        <p>Fluxos inteligentes que conectam anúncio, página, atendimento e venda — com IA entendendo e respondendo cada cliente.</p>
-        <a href="#" class="more js-wa" data-msg="Olá, Diego! Quero uma proposta para estratégias com fluxos usando IA.">Saiba mais <svg><use href="#i-arrow-right"/></svg></a>
-      </article>
+    <div class="journey" id="journey">
+      <div class="journey-line" aria-hidden="true"></div>
+      <ol class="journey-stages">
+        <li class="stage">
+          <div class="stage-head"><span class="stage-node">01</span><h3>Atrair</h3></div>
+          <ul class="icon-list">
+            <li id="criacao-de-sites">
+              <svg class="line-ic"><use href="#i-globe"/></svg>
+              <div>
+                <h4>Criação de sites</h4>
+                <p>Sites profissionais, rápidos e feitos para celular, que apresentam sua empresa com autoridade e transformam visitantes em contatos.</p>
+                <ul class="checks"><li>Design moderno alinhado à sua marca</li><li>Carregamento rápido e SEO técnico</li><li>Integração com WhatsApp e formulários</li></ul>
+                <a href="#" class="more js-wa" data-msg="Olá, Diego! Quero uma proposta para criação de site.">Quero um site <svg><use href="#i-arrow-right"/></svg></a>
+              </div>
+            </li>
+            <li id="landing-pages">
+              <svg class="line-ic"><use href="#i-layout-template"/></svg>
+              <div>
+                <h4>Landing pages</h4>
+                <p>Páginas de venda focadas em uma única ação: gerar o contato, a venda ou o agendamento. Ideais para campanhas e lançamentos.</p>
+                <ul class="checks"><li>Copy persuasiva orientada à conversão</li><li>Estrutura pensada para tráfego pago</li><li>Pronta para testes e otimizações</li></ul>
+                <a href="#" class="more js-wa" data-msg="Olá, Diego! Quero uma proposta para landing page.">Quero uma landing page <svg><use href="#i-arrow-right"/></svg></a>
+              </div>
+            </li>
+            <li id="trafego-pago">
+              <svg class="line-ic"><use href="#i-megaphone"/></svg>
+              <div>
+                <h4>Tráfego pago</h4>
+                <p>Campanhas no Meta Ads e Google Ads para colocar sua oferta na frente de quem já tem interesse — com acompanhamento e ajustes contínuos.</p>
+                <ul class="checks"><li>Segmentação do público certo</li><li>Criativos e ofertas testados</li><li>Otimização baseada em dados</li></ul>
+                <a href="#" class="more js-wa" data-msg="Olá, Diego! Quero uma proposta para tráfego pago.">Quero mais clientes <svg><use href="#i-arrow-right"/></svg></a>
+              </div>
+            </li>
+            <li id="seo-google">
+              <svg class="line-ic"><use href="#i-search-check"/></svg>
+              <div>
+                <h4>Posicionamento no Google (SEO)</h4>
+                <p>Apareça quando o seu cliente pesquisa pelo que você oferece. SEO gera visitas qualificadas de forma consistente, sem depender só de anúncio.</p>
+                <ul class="checks"><li>Otimização do site e do conteúdo</li><li>Google Meu Negócio e buscas locais</li><li>Estratégia de palavras-chave do seu nicho</li></ul>
+                <a href="#" class="more js-wa" data-msg="Olá, Diego! Quero uma proposta para posicionamento no Google (SEO).">Quero aparecer no Google <svg><use href="#i-arrow-right"/></svg></a>
+              </div>
+            </li>
+          </ul>
+        </li>
+        <li class="stage">
+          <div class="stage-head"><span class="stage-node">02</span><h3>Converter</h3></div>
+          <ul class="icon-list">
+            <li id="automacao-atendimento">
+              <svg class="line-ic"><use href="#i-messages-square"/></svg>
+              <div>
+                <h4>Automações de atendimento</h4>
+                <p>Respostas rápidas e organizadas no WhatsApp e outros canais, com triagem e encaminhamento automático.</p>
+                <a href="#" class="more js-wa" data-msg="Olá, Diego! Quero uma proposta para automação de atendimento.">Saiba mais <svg><use href="#i-arrow-right"/></svg></a>
+              </div>
+            </li>
+            <li id="automacao-vendas">
+              <svg class="line-ic"><use href="#i-shopping-cart"/></svg>
+              <div>
+                <h4>Automações de venda</h4>
+                <p>Follow-ups, lembretes e sequências que mantêm o lead aquecido até o fechamento, sem depender da memória da equipe.</p>
+                <a href="#" class="more js-wa" data-msg="Olá, Diego! Quero uma proposta para automação de vendas.">Saiba mais <svg><use href="#i-arrow-right"/></svg></a>
+              </div>
+            </li>
+          </ul>
+        </li>
+        <li class="stage">
+          <div class="stage-head"><span class="stage-node">03</span><h3>Fidelizar</h3></div>
+          <ul class="icon-list">
+            <li id="automacao-pos-venda">
+              <svg class="line-ic"><use href="#i-heart-handshake"/></svg>
+              <div>
+                <h4>Automações de pós-venda</h4>
+                <p>Onboarding, suporte, pesquisa de satisfação, recompra e indicação: o cliente bem cuidado volta e traz outros.</p>
+                <a href="#" class="more js-wa" data-msg="Olá, Diego! Quero uma proposta para automação de pós-venda.">Saiba mais <svg><use href="#i-arrow-right"/></svg></a>
+              </div>
+            </li>
+            <li id="ia-fluxos">
+              <svg class="line-ic"><use href="#i-brain-circuit"/></svg>
+              <div>
+                <h4>Estratégias com fluxos usando IA</h4>
+                <p>Fluxos inteligentes que conectam anúncio, página, atendimento e venda — com IA entendendo e respondendo cada cliente.</p>
+                <a href="#" class="more js-wa" data-msg="Olá, Diego! Quero uma proposta para estratégias com fluxos usando IA.">Saiba mais <svg><use href="#i-arrow-right"/></svg></a>
+              </div>
+            </li>
+          </ul>
+        </li>
+      </ol>
     </div>
-
   </div>
 </section>
 
-<!-- ===================== PORTFÓLIO (carrossel infinito) ===================== -->
+<!-- ===================== PORTFÓLIO ===================== -->
 <section class="pad" id="portfolio">
   <div class="container">
     <div class="sec-head reveal">
@@ -1043,22 +1143,62 @@ footer.site-foot{position:relative;isolation:isolate;display:flex;flex-direction
       <h2>Projetos entregues,<br><span class="hl">credibilidade comprovada</span></h2>
       <p>Produtos digitais, plataformas e páginas construídos e colocados no ar. Cada projeto abaixo é uma entrega real.</p>
     </div>
-  </div>
-
-  <div class="prod-stage reveal" id="produtos">
-    <div class="prod-loop" role="region" aria-label="Produtos digitais: Radar 2027, Radar Jurídico, Treino Mãe Ativa e Muscle Fitness 150">
-      <div class="prod-track">
-        <div class="prod-set"><article class="pcard" tabindex="0"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-radar"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Radar 2027</h3><p>Produto digital próprio, criado, publicado e vendido pela Kiwify — da página de vendas à entrega ao cliente.</p></div></article><article class="pcard" tabindex="0"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-scale"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Radar Jurídico</h3><p>Produto digital voltado ao público jurídico, com estrutura de venda online e entrega automatizada.</p></div></article><article class="pcard" tabindex="0"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-heart-handshake"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Treino Mãe Ativa</h3><p>Produto digital de treino pensado para mães, com posicionamento claro para um público específico.</p></div></article><article class="pcard" tabindex="0"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-dumbbell"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Muscle Fitness 150</h3><p>Produto digital de fitness vendido online, com página de oferta e checkout integrados.</p></div></article></div>
-        <div class="prod-set" aria-hidden="true"><article class="pcard" tabindex="-1"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-radar"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Radar 2027</h3><p>Produto digital próprio, criado, publicado e vendido pela Kiwify — da página de vendas à entrega ao cliente.</p></div></article><article class="pcard" tabindex="-1"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-scale"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Radar Jurídico</h3><p>Produto digital voltado ao público jurídico, com estrutura de venda online e entrega automatizada.</p></div></article><article class="pcard" tabindex="-1"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-heart-handshake"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Treino Mãe Ativa</h3><p>Produto digital de treino pensado para mães, com posicionamento claro para um público específico.</p></div></article><article class="pcard" tabindex="-1"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-dumbbell"/></svg></div></div><div class="pcard-body"><div class="cat">Produto digital · Kiwify</div><h3>Muscle Fitness 150</h3><p>Produto digital de fitness vendido online, com página de oferta e checkout integrados.</p></div></article></div>
-      </div>
-    </div>
-    <p class="marquee-hint"><svg><use href="#i-repeat"/></svg><span class="d-only">Passe o mouse para pausar o carrossel</span><span class="m-only">Toque e segure para pausar o carrossel</span></p>
-  </div>
-  <div class="container">
-    <div class="other-work reveal">
-      <article class="pcard" tabindex="0"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-scissors"/></svg></div></div><div class="pcard-body"><div class="cat">Plataforma · Landing page</div><h3>Barber Agência</h3><p>Plataforma para barbearias com agenda online, fila por QR code e financeiro, apresentada em uma landing page própria.</p></div></article>
-      <article class="pcard" tabindex="0"><div class="pcard-media"><span class="slot-label">Slot de imagem</span><div class="glyph"><svg><use href="#i-tv"/></svg></div></div><div class="pcard-body"><div class="cat">Projeto digital</div><h3>IPTV</h3><p>Projeto digital entregue no segmento de streaming, com presença online e estrutura de venda.</p></div></article>
-    </div>
+    <ul class="icon-list" id="produtos">
+      <li>
+        <svg class="line-ic"><use href="#i-radar"/></svg>
+        <div>
+          <div class="cat">Produto digital · Kiwify</div>
+          <h3>Radar 2027</h3>
+          <p>Produto digital próprio, criado, publicado e vendido pela Kiwify — da página de vendas à entrega ao cliente.</p>
+          <a href="#" class="more js-wa">Saiba mais <svg><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </li>
+      <li>
+        <svg class="line-ic"><use href="#i-scale"/></svg>
+        <div>
+          <div class="cat">Produto digital · Kiwify</div>
+          <h3>Radar Jurídico</h3>
+          <p>Produto digital voltado ao público jurídico, com estrutura de venda online e entrega automatizada.</p>
+          <a href="#" class="more js-wa">Saiba mais <svg><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </li>
+      <li>
+        <svg class="line-ic"><use href="#i-heart-handshake"/></svg>
+        <div>
+          <div class="cat">Produto digital · Kiwify</div>
+          <h3>Treino Mãe Ativa</h3>
+          <p>Produto digital de treino pensado para mães, com posicionamento claro para um público específico.</p>
+          <a href="#" class="more js-wa">Saiba mais <svg><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </li>
+      <li>
+        <svg class="line-ic"><use href="#i-dumbbell"/></svg>
+        <div>
+          <div class="cat">Produto digital · Kiwify</div>
+          <h3>Muscle Fitness 150</h3>
+          <p>Produto digital de fitness vendido online, com página de oferta e checkout integrados.</p>
+          <a href="#" class="more js-wa">Saiba mais <svg><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </li>
+      <li>
+        <svg class="line-ic"><use href="#i-scissors"/></svg>
+        <div>
+          <div class="cat">Plataforma · Landing page</div>
+          <h3>Barber Agência</h3>
+          <p>Plataforma para barbearias com agenda online, fila por QR code e financeiro, apresentada em uma landing page própria.</p>
+          <a href="#" class="more js-wa">Saiba mais <svg><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </li>
+      <li>
+        <svg class="line-ic"><use href="#i-tv"/></svg>
+        <div>
+          <div class="cat">Projeto digital</div>
+          <h3>IPTV</h3>
+          <p>Projeto digital entregue no segmento de streaming, com presença online e estrutura de venda.</p>
+          <a href="#" class="more js-wa">Saiba mais <svg><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </li>
+    </ul>
   </div>
 </section>
 
@@ -1070,20 +1210,12 @@ footer.site-foot{position:relative;isolation:isolate;display:flex;flex-direction
       <h2>Do primeiro contato<br><span class="hl">ao resultado</span></h2>
       <p>Um processo simples e transparente, começando por uma conversa no WhatsApp.</p>
     </div>
-    <div class="how">
-    <div class="timeline stagger" id="timeline" role="tablist" aria-label="Etapas">
-      <div class="tstep reveal" style="--i:0"><div class="dot"><svg><use href="#i-search"/></svg></div><div class="card"><span class="n">ETAPA 01</span><h3>Diagnóstico</h3><p>Você conta sobre o seu negócio, seus objetivos e o que hoje trava o crescimento.</p></div></div>
-      <div class="tstep reveal" style="--i:1"><div class="dot"><svg><use href="#i-map-pin"/></svg></div><div class="card"><span class="n">ETAPA 02</span><h3>Estratégia e proposta</h3><p>Montamos o plano com os serviços certos para o seu momento e enviamos uma proposta clara.</p></div></div>
-      <div class="tstep reveal" style="--i:2"><div class="dot"><svg><use href="#i-rocket"/></svg></div><div class="card"><span class="n">ETAPA 03</span><h3>Execução</h3><p>Criamos, configuramos e colocamos no ar: site, páginas, campanhas, SEO e automações.</p></div></div>
-      <div class="tstep reveal" style="--i:3"><div class="dot"><svg><use href="#i-chart-no-axes-combined"/></svg></div><div class="card"><span class="n">ETAPA 04</span><h3>Otimização</h3><p>Acompanhamos os resultados e ajustamos o que for preciso para crescer com consistência.</p></div></div>
-    </div>
-    <div class="how-demo" id="howDemo" aria-live="polite">
-      <span class="n" data-how="n">ETAPA 01</span>
-      <h3 data-how="title">Diagnóstico</h3>
-      <p data-how="text">Você conta sobre o seu negócio, seus objetivos e o que hoje trava o crescimento.</p>
-      <div class="how-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
-    </div>
-    </div>
+    <ol class="steps" id="steps">
+      <li><span class="n">01</span><div><span class="k">ETAPA 01</span><h3>Diagnóstico</h3><p>Você conta sobre o seu negócio, seus objetivos e o que hoje trava o crescimento.</p></div></li>
+      <li><span class="n">02</span><div><span class="k">ETAPA 02</span><h3>Estratégia e proposta</h3><p>Montamos o plano com os serviços certos para o seu momento e enviamos uma proposta clara.</p></div></li>
+      <li><span class="n">03</span><div><span class="k">ETAPA 03</span><h3>Execução</h3><p>Criamos, configuramos e colocamos no ar: site, páginas, campanhas, SEO e automações.</p></div></li>
+      <li><span class="n">04</span><div><span class="k">ETAPA 04</span><h3>Otimização</h3><p>Acompanhamos os resultados e ajustamos o que for preciso para crescer com consistência.</p></div></li>
+    </ol>
   </div>
 </section>
 
@@ -1094,14 +1226,14 @@ footer.site-foot{position:relative;isolation:isolate;display:flex;flex-direction
       <span class="eyebrow">Por que investir agora</span>
       <h2>O que muda quando a tecnologia<br><span class="hl">trabalha pelo seu negócio</span></h2>
     </div>
-    <div class="benefits stagger">
-      <div class="ben reveal"><div class="top"><div class="ic"><svg><use href="#i-users"/></svg></div><span class="idx">01</span></div><h3>Mais clientes chegando</h3><p>Tráfego pago, SEO e páginas bem feitas colocam sua empresa na frente de quem está procurando.</p></div>
-      <div class="ben reveal"><div class="top"><div class="ic"><svg><use href="#i-trending-up"/></svg></div><span class="idx">02</span></div><h3>Mais faturamento</h3><p>Um funil organizado converte melhor cada contato e abre espaço para recompra e indicações.</p></div>
-      <div class="ben reveal"><div class="top"><div class="ic"><svg><use href="#i-clock"/></svg></div><span class="idx">03</span></div><h3>Menos trabalho manual</h3><p>Automações cuidam de respostas, follow-ups e pós-venda enquanto você foca no que faz melhor.</p></div>
-      <div class="ben reveal"><div class="top"><div class="ic"><svg><use href="#i-shield-check"/></svg></div><span class="idx">04</span></div><h3>Mais credibilidade</h3><p>Uma presença digital profissional passa confiança e ajuda o cliente a escolher você.</p></div>
-      <div class="ben reveal"><div class="top"><div class="ic"><svg><use href="#i-gauge"/></svg></div><span class="idx">05</span></div><h3>Decisões com dados</h3><p>Você enxerga de onde vêm os contatos e o que está funcionando, para investir com segurança.</p></div>
-      <div class="ben reveal"><div class="top"><div class="ic"><svg><use href="#i-rocket"/></svg></div><span class="idx">06</span></div><h3>Crescimento escalável</h3><p>Processos e fluxos com IA que acompanham o aumento da demanda sem perder qualidade.</p></div>
-    </div>
+    <ul class="icon-list">
+      <li><svg class="line-ic"><use href="#i-users"/></svg><div><h3>Mais clientes chegando</h3><p>Tráfego pago, SEO e páginas bem feitas colocam sua empresa na frente de quem está procurando.</p></div></li>
+      <li><svg class="line-ic"><use href="#i-trending-up"/></svg><div><h3>Mais faturamento</h3><p>Um funil organizado converte melhor cada contato e abre espaço para recompra e indicações.</p></div></li>
+      <li><svg class="line-ic"><use href="#i-clock"/></svg><div><h3>Menos trabalho manual</h3><p>Automações cuidam de respostas, follow-ups e pós-venda enquanto você foca no que faz melhor.</p></div></li>
+      <li><svg class="line-ic"><use href="#i-shield-check"/></svg><div><h3>Mais credibilidade</h3><p>Uma presença digital profissional passa confiança e ajuda o cliente a escolher você.</p></div></li>
+      <li><svg class="line-ic"><use href="#i-gauge"/></svg><div><h3>Decisões com dados</h3><p>Você enxerga de onde vêm os contatos e o que está funcionando, para investir com segurança.</p></div></li>
+      <li><svg class="line-ic"><use href="#i-rocket"/></svg><div><h3>Crescimento escalável</h3><p>Processos e fluxos com IA que acompanham o aumento da demanda sem perder qualidade.</p></div></li>
+    </ul>
   </div>
 </section>
 
@@ -1274,15 +1406,16 @@ footer.site-foot{position:relative;isolation:isolate;display:flex;flex-direction
   var root = document.documentElement;
   var toggle = document.getElementById("themeToggle");
   function applyTheme(t){
-    if (t === "light") root.setAttribute("data-theme", "light"); else root.removeAttribute("data-theme");
-    toggle.setAttribute("aria-pressed", t === "light" ? "true" : "false");
+    if (t === "dark") root.setAttribute("data-theme", "dark"); else root.removeAttribute("data-theme");
+    toggle.setAttribute("aria-pressed", t === "dark" ? "true" : "false");
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", t === "light" ? "#F6F8FC" : "#0A1628");
+    if (meta) meta.setAttribute("content", t === "dark" ? "#16233D" : "#F5F7FB");
+    root.dispatchEvent(new Event("deviego-theme"));
   }
   var saved = null; try { saved = localStorage.getItem("deviego-theme"); } catch(e){}
-  applyTheme(saved === "light" ? "light" : "dark");
+  applyTheme(saved === "dark" ? "dark" : "light");
   toggle.addEventListener("click", function(){
-    var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
     applyTheme(next);
     try { localStorage.setItem("deviego-theme", next); } catch(e){}
   });
@@ -1352,6 +1485,23 @@ footer.site-foot{position:relative;isolation:isolate;display:flex;flex-direction
   initOffer();
   initHow();
   initFooter();
+  watchLine(document.getElementById("journey"));
+  watchLine(document.getElementById("steps"));
+
+  function watchLine(el){
+    if (!el) return;
+    var mark = function(){ el.classList.add("is-in"); };
+    if (reduce) { mark(); return; }
+    if (!("IntersectionObserver" in window)) { mark(); return; }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (!en.isIntersecting) return;
+        mark();
+        io.disconnect();
+      });
+    }, { threshold: 0.2 });
+    io.observe(el);
+  }
 
   function initOffer(){
     var board = document.getElementById("offerBoard");
@@ -1635,10 +1785,13 @@ footer.site-foot{position:relative;isolation:isolate;display:flex;flex-direction
         amp = still ? 0 : (w < 800 ? 4 : 8) + band * (w < 800 ? 2 : 5);
         y = h * (0.38 + band * 0.12);
         g = ctx.createLinearGradient(0, y - 50, 0, h);
+        var dark = document.documentElement.getAttribute("data-theme") === "dark";
+        var rgb = dark ? "143, 184, 255" : "36, 86, 196";
         var light = w < 800 ? 0.45 : 1;
-        g.addColorStop(0, "rgba(143, 192, 255, 0)");
-        g.addColorStop(0.5, "rgba(90, 162, 255, " + ((0.08 + band * 0.04) * light) + ")");
-        g.addColorStop(1, "rgba(47, 123, 255, " + ((0.16 + band * 0.06) * light) + ")");
+        var base = dark ? 0.07 : 0.045;
+        g.addColorStop(0, "rgba(" + rgb + ", 0)");
+        g.addColorStop(0.5, "rgba(" + rgb + ", " + ((base + band * 0.02) * light) + ")");
+        g.addColorStop(1, "rgba(" + rgb + ", " + ((base * 2 + band * 0.03) * light) + ")");
         ctx.fillStyle = g;
         ctx.beginPath();
         ctx.moveTo(0, h);
@@ -1664,6 +1817,9 @@ footer.site-foot{position:relative;isolation:isolate;display:flex;flex-direction
       size();
       if (reduce) draw(true, 0);
     });
+    document.documentElement.addEventListener("deviego-theme", function(){
+      if (reduce || !mistOn) draw(true, 0);
+    });
     if ("IntersectionObserver" in window && !reduce) {
       var io = new IntersectionObserver(function(entries){
         entries.forEach(function(en){
@@ -1676,6 +1832,8 @@ footer.site-foot{position:relative;isolation:isolate;display:flex;flex-direction
     }
   }
 })();
+
+
 
 
 

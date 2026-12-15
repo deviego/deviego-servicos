@@ -24,15 +24,16 @@
   var root = document.documentElement;
   var toggle = document.getElementById("themeToggle");
   function applyTheme(t){
-    if (t === "light") root.setAttribute("data-theme", "light"); else root.removeAttribute("data-theme");
-    toggle.setAttribute("aria-pressed", t === "light" ? "true" : "false");
+    if (t === "dark") root.setAttribute("data-theme", "dark"); else root.removeAttribute("data-theme");
+    toggle.setAttribute("aria-pressed", t === "dark" ? "true" : "false");
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", t === "light" ? "#F6F8FC" : "#0A1628");
+    if (meta) meta.setAttribute("content", t === "dark" ? "#16233D" : "#F5F7FB");
+    root.dispatchEvent(new Event("deviego-theme"));
   }
   var saved = null; try { saved = localStorage.getItem("deviego-theme"); } catch(e){}
-  applyTheme(saved === "light" ? "light" : "dark");
+  applyTheme(saved === "dark" ? "dark" : "light");
   toggle.addEventListener("click", function(){
-    var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
     applyTheme(next);
     try { localStorage.setItem("deviego-theme", next); } catch(e){}
   });
@@ -102,6 +103,23 @@
   initOffer();
   initHow();
   initFooter();
+  watchLine(document.getElementById("journey"));
+  watchLine(document.getElementById("steps"));
+
+  function watchLine(el){
+    if (!el) return;
+    var mark = function(){ el.classList.add("is-in"); };
+    if (reduce) { mark(); return; }
+    if (!("IntersectionObserver" in window)) { mark(); return; }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (!en.isIntersecting) return;
+        mark();
+        io.disconnect();
+      });
+    }, { threshold: 0.2 });
+    io.observe(el);
+  }
 
   function initOffer(){
     var board = document.getElementById("offerBoard");
@@ -385,10 +403,13 @@
         amp = still ? 0 : (w < 800 ? 4 : 8) + band * (w < 800 ? 2 : 5);
         y = h * (0.38 + band * 0.12);
         g = ctx.createLinearGradient(0, y - 50, 0, h);
+        var dark = document.documentElement.getAttribute("data-theme") === "dark";
+        var rgb = dark ? "143, 184, 255" : "36, 86, 196";
         var light = w < 800 ? 0.45 : 1;
-        g.addColorStop(0, "rgba(143, 192, 255, 0)");
-        g.addColorStop(0.5, "rgba(90, 162, 255, " + ((0.08 + band * 0.04) * light) + ")");
-        g.addColorStop(1, "rgba(47, 123, 255, " + ((0.16 + band * 0.06) * light) + ")");
+        var base = dark ? 0.07 : 0.045;
+        g.addColorStop(0, "rgba(" + rgb + ", 0)");
+        g.addColorStop(0.5, "rgba(" + rgb + ", " + ((base + band * 0.02) * light) + ")");
+        g.addColorStop(1, "rgba(" + rgb + ", " + ((base * 2 + band * 0.03) * light) + ")");
         ctx.fillStyle = g;
         ctx.beginPath();
         ctx.moveTo(0, h);
@@ -413,6 +434,9 @@
     window.addEventListener("resize", function(){
       size();
       if (reduce) draw(true, 0);
+    });
+    document.documentElement.addEventListener("deviego-theme", function(){
+      if (reduce || !mistOn) draw(true, 0);
     });
     if ("IntersectionObserver" in window && !reduce) {
       var io = new IntersectionObserver(function(entries){
