@@ -2,7 +2,7 @@
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // WhatsApp
-  var num = String(window.DEVEGO_WHATSAPP || "").replace(/[^0-9X]/gi, ""); // mantém o placeholder 55XXXXXXXXXXX até ser trocado
+  var num = String(window.DEVEGO_WHATSAPP || "").replace(/[^0-9]/g, "");
   var defaultMsg = window.DEVEGO_WHATSAPP_MSG || "Olá, Diego! Quero uma proposta.";
   document.querySelectorAll("a.js-wa").forEach(function(a){
     var msg = a.getAttribute("data-msg") || defaultMsg;

@@ -1,10 +1,6 @@
 # deviego serviços — landing page
 
-> ## ⚠️ TODO(DIEGO): número do WhatsApp ainda é placeholder
->
-> Todos os botões de WhatsApp usam o número **`55XXXXXXXXXXX`**, definido em **`index.html`** (perto do topo, dentro do bloco "CONFIGURAÇÃO DO WHATSAPP").
-> Enquanto não for trocado, os botões de contato **não abrem uma conversa real**.
-> Procure por `TODO(DIEGO)` no `index.html` para achar o lugar exato.
+> O número do WhatsApp é **`5521983120628`**, definido em **`index.html`** (perto do topo, dentro do bloco "CONFIGURAÇÃO DO WHATSAPP").
 
 ## O que é
 
@@ -19,9 +15,9 @@ Landing page da **deviego serviços** (Diego Domingues), em português, no estil
 1. Abra `index.html`.
 2. Perto do topo (aprox. linha 12), encontre:
    ```js
-   window.DEVEGO_WHATSAPP = "55XXXXXXXXXXX";
+   window.DEVEGO_WHATSAPP = "5521983120628";
    ```
-3. Troque `55XXXXXXXXXXX` pelo número do WhatsApp Business no formato **55 + DDD + número**, só dígitos (ex.: `5547999998888`).
+3. O número atual é **5521983120628**. Para trocar, use o formato **55 + DDD + número**, só dígitos.
 4. Se quiser, ajuste também a mensagem padrão em `window.DEVEGO_WHATSAPP_MSG`.
 5. Salve e faça commit/push na `main` (veja abaixo).
 
@@ -36,7 +32,6 @@ O número só precisa ser alterado **neste lugar**; todos os botões leem essa v
 
 ## Pendências
 
-- [ ] Número do WhatsApp Business (ver TODO acima).
-- [ ] Logo da Veadin (hoje é um wordmark em texto).
+- [x] Número do WhatsApp Business: 5521983120628.
 - [ ] Confirmar se o logo Neoage corresponde à New Age AdTech.
 - [ ] Domínio final: `deviegoservicos.com.br` está como placeholder no canonical.

@@ -97,8 +97,10 @@ h2{font-size:clamp(38px,5.2vw,66px);text-wrap:balance}
 .btn svg{width:18px;height:18px;flex:none}
 .btn-primary{background:linear-gradient(180deg,#3B82F6,#2563EB);color:#fff;box-shadow:0 10px 30px -10px rgba(37,99,235,.8),inset 0 1px 0 rgba(255,255,255,.18)}
 .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 36px -10px rgba(37,99,235,.95)}
-.btn-wa{background:linear-gradient(180deg,#2BDC6E,#1FBF58);color:#05230E;box-shadow:0 12px 34px -10px rgba(37,211,102,.8),inset 0 1px 0 rgba(255,255,255,.3)}
+.btn-wa{background:linear-gradient(180deg,#2BDC6E,#1FBF58);color:#FFFFFF;box-shadow:0 12px 34px -10px rgba(37,211,102,.8),inset 0 1px 0 rgba(255,255,255,.3)}
+.btn-wa:hover,.btn-wa:focus,.btn-wa:focus-visible{color:#FFFFFF}
 .btn-wa:hover{transform:translateY(-2px);box-shadow:0 18px 40px -10px rgba(37,211,102,.95)}
+.btn-wa svg{color:#FFFFFF}
 .btn-ghost{background:rgba(127,160,210,.06);border-color:var(--border);color:var(--text)}
 .btn-ghost:hover{border-color:var(--accent-2);background:var(--accent-wash)}
 .btn-sm{padding:10px 18px;font-size:14px}
@@ -204,13 +206,13 @@ h2{font-size:clamp(38px,5.2vw,66px);text-wrap:balance}
 .logos-head .line{flex:1;height:1px;background:linear-gradient(90deg,var(--border),transparent)}
 .logos-head .line.r{background:linear-gradient(90deg,transparent,var(--border))}
 .logos-label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);font-weight:700;white-space:nowrap}
-.logos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.logos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 /* LOGOS: para trocar um logo, substitua o <img> dentro de .logo-media (versões para tema escuro e claro) */
 .logo-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:190px;padding:26px 20px 20px;border:1px solid var(--border);border-radius:20px;background:linear-gradient(180deg,var(--card-grad-top),var(--card-grad-bot));text-align:center;transition:border-color .25s,transform .25s,box-shadow .25s}
 .logo-item:hover{border-color:rgba(90,162,255,.55);transform:translateY(-4px);box-shadow:0 24px 50px -28px rgba(47,123,255,.6)}
 .logo-media{height:96px;display:flex;align-items:center;justify-content:center;width:100%}
 .logo-media img{max-height:100%;max-width:88%;width:auto;object-fit:contain}
-.logo-media .lg-veadin{max-height:92px}
+.logo-media .lg-vefit{max-height:92px}
 .logo-media .lg-neoage{max-height:52px;max-width:92%}
 .logo-media .lg-sbt{max-height:96px}
 .logo-light{display:none!important}
@@ -391,7 +393,9 @@ footer li a:hover{color:var(--text)}
 
 /* ===================== WHATSAPP FLUTUANTE ===================== */
 .wa-float{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:10px}
-.wa-float a{width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;color:#fff;box-shadow:0 14px 30px -8px rgba(37,211,102,.7);position:relative}
+.wa-float a,.wa-float a:hover,.wa-float a:focus,.wa-float a:focus-visible{color:#FFFFFF}
+.wa-float a{width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(37,211,102,.7);position:relative}
+.wa-float a svg{color:#FFFFFF}
 .wa-float a::before{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid rgba(37,211,102,.5);animation:pulse 2.2s ease-out infinite}
 .wa-float svg{width:30px;height:30px}
 @keyframes pulse{0%{transform:scale(.9);opacity:.9}100%{transform:scale(1.25);opacity:0}}
