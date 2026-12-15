@@ -37,6 +37,5 @@ O número só precisa ser alterado **neste lugar**; todos os botões leem essa v
 ## Pendências
 
 - [ ] Número do WhatsApp Business (ver TODO acima).
-- [ ] Logo da Veadin (hoje é um wordmark em texto).
 - [ ] Confirmar se o logo Neoage corresponde à New Age AdTech.
 - [ ] Domínio final: `deviegoservicos.com.br` está como placeholder no canonical.
