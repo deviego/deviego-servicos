@@ -78,7 +78,7 @@ export function Projects() {
                 <span className="block text-xs uppercase leading-relaxed tracking-[0.14em] text-[#F5F5F5] [text-shadow:0_1px_2px_rgba(0,0,0,0.95),0_2px_12px_rgba(0,0,0,0.8)]">
                   {project.tag}
                 </span>
-                <span className="mt-2 block text-xl text-[#F5F5F5] [text-shadow:0_1px_2px_rgba(0,0,0,0.9)] md:text-2xl">
+                <span className="mt-2 block text-lg leading-snug text-[#F5F5F5] [text-shadow:0_1px_2px_rgba(0,0,0,0.9)] md:text-2xl">
                   {project.title}
                 </span>
               </span>
@@ -101,7 +101,7 @@ export function Projects() {
             <img src={active.image} alt={active.alt} className="h-48 w-full object-cover sm:h-56" />
             <div className="p-6 sm:p-8">
               <p className="text-[11px] uppercase tracking-[0.2em] text-[rgba(255,255,255,0.92)]">{active.tag}</p>
-              <h3 className="mt-3 font-display text-4xl italic text-text-primary">{active.title}</h3>
+              <h3 className="mt-3 font-display text-3xl italic leading-tight text-text-primary sm:text-4xl">{active.title}</h3>
               <p className="mt-4 text-sm leading-relaxed text-[rgba(255,255,255,0.92)]">{active.detail.lead}</p>
               <ul className="mt-5 space-y-3">
                 {active.detail.points.map((point) => (

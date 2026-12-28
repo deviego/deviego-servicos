@@ -13,7 +13,7 @@ export function Navbar() {
   }, []);
 
   useEffect(() => {
-    const ids = ["inicio", "projetos", "servicos", "contato"];
+    const ids = ["inicio", "projetos", "servicos", "como-funciona", "contato"];
     const nodes = ids
       .map((id) => document.getElementById(id))
       .filter((node): node is HTMLElement => Boolean(node));
@@ -60,7 +60,9 @@ export function Navbar() {
               <a
                 key={link.id}
                 href={link.href}
-                className={`rounded-full px-2 py-1.5 text-[11px] transition-colors sm:px-4 sm:py-2 sm:text-sm ${
+                className={`whitespace-nowrap rounded-full px-2 py-1.5 text-[11px] transition-colors sm:px-4 sm:py-2 sm:text-sm ${
+                  link.id === "como-funciona" ? "hidden lg:inline-flex" : ""
+                } ${
                   isActive
                     ? "bg-stroke/50 text-text-primary"
                     : "text-muted hover:bg-stroke/50 hover:text-text-primary"
