@@ -3,6 +3,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Contact } from "./components/Contact";
 import { Explorations } from "./components/Explorations";
 import { Hero } from "./components/Hero";
+import { HowItWorks } from "./components/HowItWorks";
 import { LoadingScreen } from "./components/LoadingScreen";
 import { Navbar } from "./components/Navbar";
 import { Pillars } from "./components/Pillars";
@@ -40,6 +41,7 @@ export default function App() {
         <Hero ready={!isLoading} />
         <Projects />
         <Services />
+        <HowItWorks />
         <Explorations />
         <Pillars />
         <Contact />

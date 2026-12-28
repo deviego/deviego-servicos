@@ -11,6 +11,7 @@ export const NAV_LINKS = [
   { href: "#inicio", id: "inicio", label: "Início" },
   { href: "#projetos", id: "projetos", label: "Projetos" },
   { href: "#servicos", id: "servicos", label: "Serviços" },
+  { href: "#como-funciona", id: "como-funciona", label: "Como funciona" },
 ] as const;
 
 export type ProjectLink = {
@@ -35,62 +36,64 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
-    title: "Academia VE Gym",
-    tag: "Automação ponta a ponta com IA",
-    image: "/images/automacao.jpg",
-    alt: "Placa eletrônica em close, com trilhas e componentes",
+    title: "Neoage",
+    tag: "Estratégia de negócio e performance operacional com IA",
+    image: "/images/exp-infra.jpg",
+    alt: "Terra vista do espaço à noite, com cidades iluminadas",
     span: "md:col-span-7",
     aspect: "aspect-[4/3] md:aspect-auto md:h-[26rem]",
     detail: {
-      lead: "Automação de ponta a ponta da academia VE Gym, integrando atendimento ao cliente e processos internos com inteligência artificial.",
+      lead: "Estratégia de negócio, performance operacional com IA integrada de ponta a ponta alavancando os resultados.",
       points: [
-        "Atendimento ao cliente integrado com inteligência artificial",
-        "Processos internos da academia automatizados de ponta a ponta",
+        "IA integrada de ponta a ponta na performance operacional",
+        "US$ 5 milhões faturados em mídia programática",
       ],
     },
   },
   {
-    title: "Operação Tele Sena",
-    tag: "Modernização de sistemas legados e serviços digitais",
+    title: "Grupo Silvio Santos (Tele Sena)",
+    tag: "Modernização de sistemas legados e treinamento da equipe",
     image: "/images/sistemas.jpg",
     alt: "Racks de servidores com cabos e luzes de operação",
     span: "md:col-span-5",
     aspect: "aspect-[4/3] md:aspect-auto md:h-[26rem]",
     detail: {
-      lead: "Atualização e modernização dos sistemas legados da operação da Tele Sena e de outros serviços digitais.",
+      lead: "Modernização de sistemas legados e treinamento da equipe responsável no novo sistema, trazendo crescimento e agilidade para uma operação que movimenta milhões de reais no primeiro trimestre e R$ 1 milhão por mês na reta final do ano, além de outros serviços digitais e diferentes setores.",
       points: [
-        "Atualização dos sistemas legados da operação da Tele Sena",
-        "Modernização de outros serviços digitais",
+        "Modernização de sistemas legados e treinamento da equipe responsável no novo sistema",
+        "Operação que movimenta milhões de reais no primeiro trimestre e R$ 1 milhão por mês na reta final do ano",
+        "Outros serviços digitais e diferentes setores",
       ],
     },
   },
   {
-    title: "Mídia Programática — US$ 5M",
-    tag: "Escala em receita digital e aquisição com tráfego pago",
-    image: "/images/exp-infra.jpg",
-    alt: "Terra vista do espaço à noite, com cidades iluminadas",
+    title: "VE Gym",
+    tag: "CRM, venda, pós-venda e atendimento com IA",
+    image: "/images/automacao.jpg",
+    alt: "Placa eletrônica em close, com trilhas e componentes",
     span: "md:col-span-5",
     aspect: "aspect-[4/3] md:aspect-auto md:h-[26rem]",
     detail: {
-      lead: "US$ 5 milhões faturados na área de mídia programática.",
+      lead: "CRM automatizado, venda e pós-venda, agendamentos, atendimento e avaliações feitas com IA integrados ao sistema atual da companhia.",
       points: [
-        "US$ 5 milhões faturados em mídia programática",
-        "Aquisição de clientes com tráfego pago, aliada a tecnologia e automação",
+        "CRM automatizado, venda e pós-venda",
+        "Agendamentos, atendimento e avaliações feitas com IA",
+        "Integração ao sistema atual da companhia",
       ],
     },
   },
   {
-    title: "Produtos Digitais & Experiências Interativas",
-    tag: "White Label imobiliário e gravação com drone",
+    title: "Drone & Mercado Imobiliário (Santa Catarina)",
+    tag: "Captação aérea com drone e aquisição de clientes",
     image: "/images/imobiliaria.jpg",
     alt: "Torres corporativas vistas de baixo, em luz de fim de tarde",
     span: "md:col-span-7",
     aspect: "aspect-[4/3] md:aspect-auto md:h-[26rem]",
     detail: {
-      lead: "Produtos digitais e experiências interativas no ar, com posicionamento visual e gravação com drone.",
+      lead: "Captação e novas aquisições de clientes no setor imobiliário por Santa Catarina, com captações aéreas com drone e crescimento exponencial na operação.",
       points: [
-        "Site White Label para imobiliária, com gravação com drone",
-        "Vitrine interativa 3D de casa exclusiva, com captação aérea",
+        "Captação e novas aquisições de clientes no setor imobiliário por Santa Catarina",
+        "Captações aéreas com drone e crescimento exponencial na operação",
       ],
       links: [
         {
@@ -105,6 +108,16 @@ export const PROJECTS: Project[] = [
     },
   },
 ];
+
+export const HOW_IT_WORKS = [
+  "Análise do negócio",
+  "Planejamento estratégico",
+  "Posicionamento digital",
+  "Veiculação com tráfego pago",
+  "Copy de venda e pós-venda com IA",
+  "Análise e melhoria do fluxo operacional do negócio para ter escala",
+  "Resultado de faturamento",
+] as const;
 
 export const SERVICES = [
   {
