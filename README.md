@@ -40,17 +40,13 @@ Se o painel da Vercel estiver com preset “Other” e sem comando de build, aju
 
 ## WhatsApp
 
-O botão principal de contato aponta para um link configurável em `src/lib/site.ts`:
+O botão principal de contato aponta para o WhatsApp oficial do Diego, configurado em `src/lib/site.ts`:
 
 ```ts
-export const WHATSAPP_NUMBER = "55XXXXXXXXXXX";
+export const WHATSAPP_NUMBER = "5521983120628";
 ```
 
-`55XXXXXXXXXXX` é um **placeholder**. Troque pelo número real do Diego antes de usar a página em prospecção.
-
-Formato: `55` + DDD + número, somente dígitos.
-
-A landing anterior deste repositório usava o número `5521983120628`. Se esse continuar sendo o WhatsApp, substitua o placeholder por ele.
+Número confirmado: `(21) 98312-0628`. Formato do link: `55` + DDD + número, somente dígitos.
 
 A mensagem padrão é:
 
@@ -58,7 +54,7 @@ A mensagem padrão é:
 
 O link gerado segue o padrão:
 
-`https://wa.me/55XXXXXXXXXXX?text=Ol%C3%A1%20Diego%2C%20quero%20falar%20sobre%20automa%C3%A7%C3%A3o%20e%20sistemas%20para%20minha%20empresa.`
+`https://wa.me/5521983120628?text=Ol%C3%A1%20Diego%2C%20quero%20falar%20sobre%20automa%C3%A7%C3%A3o%20e%20sistemas%20para%20minha%20empresa.`
 
 ## Projetos com link real
 

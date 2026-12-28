@@ -1,13 +1,8 @@
 /**
- * WhatsApp do Diego.
- *
- * PLACEHOLDER: substitua `55XXXXXXXXXXX` pelo número real.
- * Formato: 55 + DDD + número, somente dígitos. Exemplo de formato: 5511999998888.
- *
- * A landing anterior deste repositório usava o número 5521983120628.
- * Troque o placeholder abaixo antes de publicar a página para prospecção.
+ * WhatsApp oficial do Diego: 5521983120628 — (21) 98312-0628.
+ * Formato: 55 + DDD + número, somente dígitos.
  */
-export const WHATSAPP_NUMBER = "55XXXXXXXXXXX";
+export const WHATSAPP_NUMBER = "5521983120628";
 
 export const WHATSAPP_MESSAGE =
   "Olá Diego, quero falar sobre automação e sistemas para minha empresa.";
