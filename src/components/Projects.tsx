@@ -75,7 +75,7 @@ export function Projects() {
                 }}
               />
               <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-5 md:p-6">
-                <span className="block text-[11px] uppercase tracking-[0.18em] text-white/70">{project.tag}</span>
+                <span className="block text-[11px] uppercase tracking-[0.18em] text-white/90">{project.tag}</span>
                 <span className="mt-2 block text-xl text-white md:text-2xl">{project.title}</span>
               </span>
               <span className="absolute inset-0 flex items-center justify-center bg-bg/70 p-4 opacity-0 backdrop-blur-lg transition duration-500 group-hover:opacity-100 group-focus-visible:opacity-100">

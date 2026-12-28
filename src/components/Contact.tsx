@@ -31,24 +31,25 @@ export function Contact() {
     <>
       <section id="contato" className="relative scroll-mt-28 overflow-hidden bg-bg">
         <HlsBackground flip />
-        <div className="absolute inset-0 bg-black/60" />
+        <div className="absolute inset-0 bg-black/55" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.42)_0%,rgba(0,0,0,0.22)_48%,rgba(0,0,0,0.58)_100%)]" />
 
         <div className="relative z-10">
           <div className="overflow-hidden py-10 md:py-16">
             <div ref={trackRef} className="flex w-max">
-              <p className="whitespace-nowrap font-display text-4xl italic text-text-primary/85 md:text-6xl">{line}</p>
-              <p className="whitespace-nowrap font-display text-4xl italic text-text-primary/85 md:text-6xl" aria-hidden="true">
+              <p className="whitespace-nowrap font-display text-4xl italic text-[#F5F5F5] md:text-6xl">{line}</p>
+              <p className="whitespace-nowrap font-display text-4xl italic text-[#F5F5F5] md:text-6xl" aria-hidden="true">
                 {line}
               </p>
             </div>
           </div>
 
           <div className="mx-auto max-w-3xl px-6 pb-20 pt-4 text-center md:pb-28">
-            <p className="text-xs uppercase tracking-[0.3em] text-white/60">Contato</p>
-            <h2 className="mt-6 font-display text-5xl italic leading-[0.95] text-text-primary md:text-7xl">
+            <p className="text-xs uppercase tracking-[0.3em] text-[#F5F5F5] [text-shadow:0_1px_2px_rgba(0,0,0,0.85)]">Contato</p>
+            <h2 className="mt-6 font-display text-5xl italic leading-[0.95] text-[#F5F5F5] [text-shadow:0_2px_20px_rgba(0,0,0,0.55)] md:text-7xl">
               Fale direto com o Diego.
             </h2>
-            <p className="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-white/75 md:text-base">
+            <p className="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-[rgba(255,255,255,0.92)] [text-shadow:0_1px_2px_rgba(0,0,0,0.85)] md:text-base">
               Fundador da deviego serviços. Uma conversa objetiva com donos de negócio sobre automação,
               sistemas sob medida e o posicionamento visual da empresa.
             </p>

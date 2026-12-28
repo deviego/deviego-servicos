@@ -82,9 +82,10 @@ export function HlsBackground({ flip = false }: Props) {
       {failed ? null : (
         <video
           ref={videoRef}
-          className="absolute left-1/2 top-1/2 min-h-full min-w-full object-cover"
+          className="absolute left-1/2 top-1/2 min-h-full min-w-full object-cover opacity-90"
           style={{
             transform: flip ? "translate(-50%, -50%) scaleY(-1)" : "translate(-50%, -50%)",
+            filter: "saturate(0.78) brightness(0.78)",
           }}
           autoPlay
           muted

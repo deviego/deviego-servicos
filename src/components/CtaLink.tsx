@@ -11,7 +11,7 @@ export function CtaLink({ href, children, variant, external = false }: Props) {
   const inner =
     variant === "solid"
       ? "bg-text-primary text-bg group-hover:bg-bg group-hover:text-text-primary"
-      : "border-2 border-stroke bg-bg text-text-primary group-hover:border-transparent";
+      : "border-2 border-white/35 bg-bg/80 text-[#F5F5F5] group-hover:border-transparent";
 
   return (
     <a
