@@ -9,8 +9,8 @@ export function Services() {
         <SectionHeader
           eyebrow="Especialização"
           before="O que"
-          italic="automatizamos"
-          subtext="Tecnologia aplicada diretamente na rotina comercial e operacional da sua empresa."
+          italic="entregamos"
+          subtext="Tecnologia, IA e automação para destravar e escalar o faturamento real das empresas."
         />
 
         <div className="flex flex-col gap-4">

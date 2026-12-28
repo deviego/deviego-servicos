@@ -13,6 +13,11 @@ export const NAV_LINKS = [
   { href: "#servicos", id: "servicos", label: "Serviços" },
 ] as const;
 
+export type ProjectLink = {
+  label: string;
+  href: string;
+};
+
 export type Project = {
   title: string;
   tag: string;
@@ -24,57 +29,78 @@ export type Project = {
   detail?: {
     lead: string;
     points: string[];
+    links?: ProjectLink[];
   };
 };
 
 export const PROJECTS: Project[] = [
   {
-    title: "Site White Label · Imobiliária",
-    tag: "Posicionamento B2B + gravação com drone",
-    image: "/images/imobiliaria.jpg",
-    alt: "Torres corporativas vistas de baixo, em luz de fim de tarde",
-    span: "md:col-span-7",
-    aspect: "aspect-[4/3]",
-    href: "https://whitelabel-imobiliaria-deviego.vercel.app",
-  },
-  {
-    title: "Vitrine Interativa 3D · Casa Exclusiva",
-    tag: "Tour 3D, planta interativa e captação aérea com drone",
-    image: "/images/casa.jpg",
-    alt: "Casa contemporânea com fachada escura, madeira e jardim",
-    span: "md:col-span-5",
-    aspect: "aspect-[4/3] md:aspect-[3/4]",
-    href: "https://whitelabel-casa-deviego.vercel.app",
-  },
-  {
-    title: "Automação com IA & Processos",
-    tag: "Fluxos inteligentes, atendimento e operações integradas",
+    title: "Academia VE Gym",
+    tag: "Automação ponta a ponta com IA",
     image: "/images/automacao.jpg",
     alt: "Placa eletrônica em close, com trilhas e componentes",
-    span: "md:col-span-5",
-    aspect: "aspect-[4/3] md:aspect-[3/4]",
+    span: "md:col-span-7",
+    aspect: "aspect-[4/3] md:aspect-auto md:h-[26rem]",
     detail: {
-      lead: "A automação entra na rotina que a empresa já tem: leads, atendimento e tarefas que hoje dependem de alguém lembrar.",
+      lead: "Automação de ponta a ponta da academia VE Gym, integrando atendimento ao cliente e processos internos com inteligência artificial.",
       points: [
-        "Triagem de leads e respostas nos canais que o time já usa",
-        "Rotinas comerciais que seguem o processo da empresa",
-        "Integração entre atendimento, agenda e o próximo passo da venda",
+        "Atendimento ao cliente integrado com inteligência artificial",
+        "Processos internos da academia automatizados de ponta a ponta",
       ],
     },
   },
   {
-    title: "Sistemas de Ponta & Painéis Internos",
-    tag: "Software sob medida, gestão comercial e PDV",
+    title: "Operação Tele Sena",
+    tag: "Modernização de sistemas legados e serviços digitais",
     image: "/images/sistemas.jpg",
     alt: "Racks de servidores com cabos e luzes de operação",
-    span: "md:col-span-7",
-    aspect: "aspect-[4/3]",
+    span: "md:col-span-5",
+    aspect: "aspect-[4/3] md:aspect-auto md:h-[26rem]",
     detail: {
-      lead: "Software desenhado para a operação real: painel, PDV e gestão comercial no mesmo fluxo.",
+      lead: "Atualização e modernização dos sistemas legados da operação da Tele Sena e de outros serviços digitais.",
       points: [
-        "Plataformas web e painéis administrativos sob medida",
-        "PDV e gestão comercial alinhados ao jeito que a equipe trabalha",
-        "Integrações entre as ferramentas que a empresa já usa",
+        "Atualização dos sistemas legados da operação da Tele Sena",
+        "Modernização de outros serviços digitais",
+      ],
+    },
+  },
+  {
+    title: "Mídia Programática — US$ 5M",
+    tag: "Escala em receita digital e aquisição com tráfego pago",
+    image: "/images/exp-infra.jpg",
+    alt: "Terra vista do espaço à noite, com cidades iluminadas",
+    span: "md:col-span-5",
+    aspect: "aspect-[4/3] md:aspect-auto md:h-[26rem]",
+    detail: {
+      lead: "US$ 5 milhões faturados na área de mídia programática.",
+      points: [
+        "US$ 5 milhões faturados em mídia programática",
+        "Aquisição de clientes com tráfego pago, aliada a tecnologia e automação",
+      ],
+    },
+  },
+  {
+    title: "Produtos Digitais & Experiências Interativas",
+    tag: "White Label imobiliário e gravação com drone",
+    image: "/images/imobiliaria.jpg",
+    alt: "Torres corporativas vistas de baixo, em luz de fim de tarde",
+    span: "md:col-span-7",
+    aspect: "aspect-[4/3] md:aspect-auto md:h-[26rem]",
+    detail: {
+      lead: "Produtos digitais e experiências interativas no ar, com posicionamento visual e gravação com drone.",
+      points: [
+        "Site White Label para imobiliária, com gravação com drone",
+        "Vitrine interativa 3D de casa exclusiva, com captação aérea",
+      ],
+      links: [
+        {
+          label: "Abrir site White Label · Imobiliária",
+          href: "https://whitelabel-imobiliaria-deviego.vercel.app",
+        },
+        {
+          label: "Abrir vitrine 3D · Casa Exclusiva",
+          href: "https://whitelabel-casa-deviego.vercel.app",
+        },
       ],
     },
   },
@@ -82,26 +108,26 @@ export const PROJECTS: Project[] = [
 
 export const SERVICES = [
   {
-    title: "Automação com Inteligência Artificial",
-    text: "Agentes, triagem de leads, rotinas comerciais e atendimento conectado aos canais da empresa.",
+    title: "Automação ponta a ponta com IA",
+    text: "Atendimento ao cliente e processos internos integrados com inteligência artificial.",
     image: "/images/automacao.jpg",
     alt: "Detalhe de uma placa eletrônica usada como metáfora de automação",
   },
   {
-    title: "Sistemas de Ponta Sob Medida",
-    text: "Plataformas web, painéis administrativos, PDV e integrações entre ferramentas sem planilhas travadas.",
+    title: "Modernização de sistemas legados e serviços digitais",
+    text: "Atualização e modernização de sistemas legados e de outros serviços digitais da operação.",
     image: "/images/svc-sistemas.jpg",
     alt: "Close de uma placa de circuito com processador",
   },
   {
-    title: "Sites de Alto Padrão & Produtos White Label",
-    text: "Páginas rápidas, responsivas e prontas para posicionar sua marca e converter contatos qualificados.",
+    title: "Aquisição de clientes com tráfego pago",
+    text: "Estruturação de aquisição de clientes com tráfego pago, aliada a tecnologia e automação.",
     image: "/images/svc-sites.jpg",
     alt: "Casa contemporânea de alto padrão com piscina e fachada clara",
   },
   {
-    title: "Gravação com Drone Integrada",
-    text: "Captação aérea de fachadas, empreendimentos e operações para elevar a percepção de valor direto no site.",
+    title: "Sistemas sob medida, experiências digitais e gravação com drone",
+    text: "Sistemas sob medida, experiências digitais e gravação com drone voltados a destravar faturamento com tecnologia.",
     image: "/images/svc-drone.jpg",
     alt: "Drone em voo sobre uma área de mata",
   },
@@ -164,18 +190,18 @@ export const EXPLORATIONS = [
   },
 ] as const;
 
-export const PILLARS = [
+export const RESULTS = [
   {
-    title: "IA Aplicada",
-    text: "Automação prática integrada ao fluxo real da empresa.",
+    value: "US$ 5M",
+    text: "Faturados em mídia programática.",
   },
   {
-    title: "Sistemas de Ponta",
-    text: "Arquitetura moderna, rápida e preparada para crescer.",
+    value: "Ponta a ponta",
+    text: "Atendimento e processos internos automatizados com IA, como na VE Gym.",
   },
   {
-    title: "Entrega Ponta a Ponta",
-    text: "Do código ao posicionamento visual, incluindo gravação com drone.",
+    value: "Sistemas críticos",
+    text: "Modernização de sistemas legados como na operação da Tele Sena e outros serviços digitais.",
   },
 ] as const;
 

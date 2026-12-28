@@ -53,10 +53,10 @@ export function Projects() {
     <section id="projetos" className="scroll-mt-28 bg-bg py-12 md:py-16">
       <div className="mx-auto max-w-[1200px] px-6 md:px-10 lg:px-16">
         <SectionHeader
-          eyebrow="Projetos & Produtos"
-          before="Soluções em"
-          italic="destaque"
-          subtext="Produtos prontos e entregas sob medida construídas para operar no mundo real."
+          eyebrow="Cases & Produtos"
+          before="Trabalhos"
+          italic="reais"
+          subtext="Cases oficiais da operação e produtos digitais que já estão no ar."
         />
 
         <div className="grid grid-cols-1 gap-5 md:grid-cols-12 md:gap-6">
@@ -74,9 +74,13 @@ export function Projects() {
                   backgroundSize: "4px 4px",
                 }}
               />
-              <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-5 md:p-6">
-                <span className="block text-[11px] uppercase tracking-[0.18em] text-white/90">{project.tag}</span>
-                <span className="mt-2 block text-xl text-white md:text-2xl">{project.title}</span>
+              <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black via-black/75 to-transparent p-5 pt-16 md:p-6 md:pt-20">
+                <span className="block text-xs uppercase leading-relaxed tracking-[0.14em] text-[#F5F5F5] [text-shadow:0_1px_2px_rgba(0,0,0,0.95),0_2px_12px_rgba(0,0,0,0.8)]">
+                  {project.tag}
+                </span>
+                <span className="mt-2 block text-xl text-[#F5F5F5] [text-shadow:0_1px_2px_rgba(0,0,0,0.9)] md:text-2xl">
+                  {project.title}
+                </span>
               </span>
               <span className="absolute inset-0 flex items-center justify-center bg-bg/70 p-4 opacity-0 backdrop-blur-lg transition duration-500 group-hover:opacity-100 group-focus-visible:opacity-100">
                 <span className="relative inline-flex max-w-full">
@@ -96,9 +100,9 @@ export function Projects() {
           <Overlay title={active.title} onClose={close}>
             <img src={active.image} alt={active.alt} className="h-48 w-full object-cover sm:h-56" />
             <div className="p-6 sm:p-8">
-              <p className="text-[11px] uppercase tracking-[0.2em] text-muted">{active.tag}</p>
+              <p className="text-[11px] uppercase tracking-[0.2em] text-[rgba(255,255,255,0.92)]">{active.tag}</p>
               <h3 className="mt-3 font-display text-4xl italic text-text-primary">{active.title}</h3>
-              <p className="mt-4 text-sm leading-relaxed text-muted">{active.detail.lead}</p>
+              <p className="mt-4 text-sm leading-relaxed text-[rgba(255,255,255,0.92)]">{active.detail.lead}</p>
               <ul className="mt-5 space-y-3">
                 {active.detail.points.map((point) => (
                   <li key={point} className="flex gap-3 text-sm leading-relaxed text-text-primary">
@@ -107,6 +111,21 @@ export function Projects() {
                   </li>
                 ))}
               </ul>
+              {active.detail.links?.length ? (
+                <div className="mt-6 flex flex-col gap-3">
+                  {active.detail.links.map((link) => (
+                    <a
+                      key={link.href}
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-full border border-stroke px-5 py-2.5 text-center text-sm text-text-primary transition-colors hover:bg-stroke/60"
+                    >
+                      {link.label}
+                    </a>
+                  ))}
+                </div>
+              ) : null}
               <div className="mt-8 flex flex-wrap gap-3">
                 <button
                   type="button"

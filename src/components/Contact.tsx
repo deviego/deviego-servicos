@@ -50,8 +50,8 @@ export function Contact() {
               Fale direto com o Diego.
             </h2>
             <p className="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-[rgba(255,255,255,0.92)] [text-shadow:0_1px_2px_rgba(0,0,0,0.85)] md:text-base">
-              Fundador da deviego serviços. Uma conversa objetiva com donos de negócio sobre automação,
-              sistemas sob medida e o posicionamento visual da empresa.
+              Fundador da deviego serviços. Uma conversa objetiva com donos de negócio sobre automação
+              com IA, sistemas legados, tráfego pago e o faturamento que a tecnologia precisa destravar.
             </p>
             <div className="mt-10 flex justify-center">
               <CtaLink href={whatsappUrl()} variant="solid" external>
